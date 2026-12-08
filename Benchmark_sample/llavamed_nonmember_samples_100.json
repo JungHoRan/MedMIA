@@ -1,0 +1,702 @@
+[
+  {
+    "id": "sample_017",
+    "image": "sample_017.jpg",
+    "text": "What does the image include in terms of design and modeling?\n<image>",
+    "gpt_answer": "The image includes the virtual design of bone defects and the fabrication of corresponding biomodels using stereolithography. Additionally, it shows the virtual design of barriers created to fit within those defects.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_030",
+    "image": "sample_030.jpg",
+    "text": "What might the image depict in relation to the left atrium and left ventricle?\n<image>",
+    "gpt_answer": "The image likely shows bubbles present in the left atrium and left ventricle, potentially visualized after several cardiac cycles. This could suggest some form of abnormality or condition affecting these chambers.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_096",
+    "image": "sample_096.jpg",
+    "text": "What can be seen in the axial CT scan of the patient?\n<image>",
+    "gpt_answer": "In the axial CT scan, a large air-filled cyst can be seen, and it is surrounded by multiple smaller cysts. This presentation is consistent with a type 1 CPAM in the patient.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_086",
+    "image": "sample_086.jpg",
+    "text": "What does the image show about the condition of the external auditory canals after one year?\n<image>",
+    "gpt_answer": "The image shows that the external auditory canals on both the right and left sides appear normal after one year.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_033",
+    "image": "sample_033.jpg",
+    "text": "What does the chest radiograph likely show in the right mid and lower zones?\n<image>",
+    "gpt_answer": "The chest radiograph likely shows a large homogeneous opacity in the right mid and lower zones. This could obscure or silhouette the structures typically visible in those areas.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_066",
+    "image": "sample_066.jpg",
+    "text": "What differences can be seen between the upper and lower rows of the MRI images?\n<image>",
+    "gpt_answer": "The upper row shows unprocessed MRI images, while the lower row displays processed versions of the same images. The processed images likely include enhancements or overlays, such as color-coded maps, to highlight specific features or data derived from the imaging, such as fiber directions in diffusion tensor imaging (DTI).",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_077",
+    "image": "sample_077.jpg",
+    "text": "What does the high-resolution CT image show in the patient's lungs?\n<image>",
+    "gpt_answer": "The high-resolution CT image shows multiple pulmonary metastases in both lungs. These metastases are represented as nodules, and their locations are indicated by red triangles in the image.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_075",
+    "image": "sample_075.jpg",
+    "text": "What does the image show about the connection of the anomaly to the lung?\n<image>",
+    "gpt_answer": "The image illustrates that the anomaly is connected to the right lower lobe of the lung. In one view, the connection is highlighted to show its location relative to the surrounding anatomy.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_012",
+    "image": "sample_012.jpg",
+    "text": "What types of imaging are mentioned in the figure, and how might they differ visually?\n<image>",
+    "gpt_answer": "The figure includes plain radiographs and computed tomography (CT) images. Plain radiographs typically show two-dimensional images of bones and joint structures, providing a general overview of fractures and alignment. CT images, on the other hand, provide a more detailed and cross-sectional view of the affected area, which can better reveal the depth and complexity of fractures or other structural issues.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_034",
+    "image": "sample_034.jpg",
+    "text": "What significant features can be seen in the thoracic HRCT image?\n<image>",
+    "gpt_answer": "In the thoracic HRCT image, a sizable mass lesion can be observed on the right side, based on the pleura. The image also shows vertebral metastases, indicating the spread of disease to the vertebrae.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_070",
+    "image": "sample_070.jpg",
+    "text": "What feature is highlighted in the image?\n<image>",
+    "gpt_answer": "The image is a non-contrast CT scan, highlighting a left temporal lobe AVM (arteriovenous malformation).",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_099",
+    "image": "sample_099.jpg",
+    "text": "What does the CT scan reveal about the bronchial structure in the image?\n<image>",
+    "gpt_answer": "The CT scan reveals a tubular-shaped opacity, which is indicative of a mucoid-filled bronchus. This finding is associated with segmental hypoattenuation in the left lower lobe.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_074",
+    "image": "sample_074.jpg",
+    "text": "What type of imaging techniques are shown in the image?\n<image>",
+    "gpt_answer": "The image includes enhanced computed tomography (CT) and a 3D reconstructed image. Enhanced CT provides detailed cross-sectional views of the chest, while the 3D reconstruction offers a visual representation of anatomical structures in three dimensions.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_002",
+    "image": "sample_002.jpg",
+    "text": "What does the CT scan in the image show about the kidney mass?\n<image>",
+    "gpt_answer": "The CT scan in the image shows a large heterogeneous mass in the left kidney with blurred or ill-defined borders. This suggests that the mass could be infiltrating surrounding structures, such as the renal housing or fat in the nearby area.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_006",
+    "image": "sample_006.jpg",
+    "text": "What can be seen in the right eye according to the image?\n<image>",
+    "gpt_answer": "The image shows the right eye with a faint central scar and horizontal endothelial pigmented lines. These features are observed after performing indentation gonioscopy.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_035",
+    "image": "sample_035.jpg",
+    "text": "What can be observed about the Schwann cell foci in the image?\n<image>",
+    "gpt_answer": "In the image, Schwann cell foci appear to be located in the lamina propria of the mucous membrane. They are positioned beneath the overlying epithelium and among the crypts. Despite their presence, the main structural features of the mucous membrane seem to be preserved.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_042",
+    "image": "sample_042.jpg",
+    "text": "How does the mass appear in the contrast CT scan?\n<image>",
+    "gpt_answer": "In the contrast CT scan, the mass seems bulky and shows inhomogeneous uptake. It is located in the upper duodenal-pancreatic angle.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_019",
+    "image": "sample_019.jpg",
+    "text": "What type of bone is depicted in the image?\n<image>",
+    "gpt_answer": "The image illustrates medullary bone, which is also known as trabecular or spongy bone. This type of bone is characterized by a network of trabeculae separated by intertrabecular spaces.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_029",
+    "image": "sample_029.jpg",
+    "text": "What might the chest X-ray show in the image?\n<image>",
+    "gpt_answer": "Based on the description, the chest X-ray in the image might appear normal, with no visible abnormalities in the lungs, heart, or surrounding structures. It might show clear lung fields without signs of infiltrates, effusion, or enlargement of the heart.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_081",
+    "image": "sample_081.jpg",
+    "text": "What does the T1-weighted image reveal about the lesion?\n<image>",
+    "gpt_answer": "The T1-weighted image shows a lesion in the left cerebellar hemisphere and vermis that appears iso- and hypointense and does not exhibit contrast enhancement. Additionally, the lesion is compressing the fourth ventricle.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_014",
+    "image": "sample_014.jpg",
+    "text": "What does the maximum intensity projection (MIP) in the image reveal?\n<image>",
+    "gpt_answer": "The maximum intensity projection (MIP) images in the image reveal areas of tracer uptake across the body. In one part of the image, there's slightly increased 18F-FDG uptake in the left upper abdomen, while another MIP highlights significantly increased 68Ga-DOTATATE uptake in the same region. Arrows are used to point out these areas of interest.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_056",
+    "image": "sample_056.jpg",
+    "text": "What might be visible in the chest radiograph shown in the image?\n<image>",
+    "gpt_answer": "While the specific visual details aren't directly described, chest radiographs generally display structures like the lungs, heart, ribs, and diaphragm. It is likely the image highlights abnormalities or changes related to the patient's condition after resuscitation, such as fluid accumulation, structural changes, or areas of concern in lung fields or heart size.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_004",
+    "image": "sample_004.jpg",
+    "text": "What does the image likely show in terms of cell staining?\n<image>",
+    "gpt_answer": "The image likely shows a section of tissue with immunohistochemical staining, where cells expressing the CD20 marker are stained positively. This staining suggests that the CD20-positive cells are prominent in the sample.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_031",
+    "image": "sample_031.jpg",
+    "text": "What can be observed in terms of magnification in the image?\n<image>",
+    "gpt_answer": "The image consists of two different magnifications of a histopathological examination of skin tissue: a low-power view at 10x magnification and a high-power view at 40x magnification. These views provide different levels of detail in the tissue sample.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_093",
+    "image": "sample_093.jpg",
+    "text": "What abnormalities can be seen in the newborn's chest radiograph?\n<image>",
+    "gpt_answer": "The chest radiograph of the newborn appears to show multiple large air-filled cysts located in the left lower lobe, which are highlighted with arrows in the image. This radiographic pattern might suggest a specific abnormality, such as type 1 CPAM.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_005",
+    "image": "sample_005.jpg",
+    "text": "What would a cephalometric image typically look like?\n<image>",
+    "gpt_answer": "A cephalometric image is typically a lateral X-ray of the head, showing a side view of the skull and facial bones. It is used to analyze craniofacial structure, dental relationships, and soft tissue landmarks. The image would likely include clearly visible outlines of the skull, jaw, teeth, and possibly soft tissue profiles.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_036",
+    "image": "sample_036.jpg",
+    "text": "What part of the lung is affected in the image?\n<image>",
+    "gpt_answer": "The image indicates that the right upper lobe of the lung is affected, showing a systematized alveolar involvement.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_024",
+    "image": "sample_024.jpg",
+    "text": "What type of imaging technique is shown in the image?\n<image>",
+    "gpt_answer": "The image appears to be a computed tomography (CT) scan, which is a detailed imaging technique often used to assess internal structures of the body.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_058",
+    "image": "sample_058.jpg",
+    "text": "What features can be seen in the CT scan image?\n<image>",
+    "gpt_answer": "The image appears to show an axial and sagittal view of a head CT scan. It highlights an acute hydrocephalus, which is an abnormal buildup of cerebrospinal fluid in the ventricles of the brain. This condition seems to be caused by a mass lesion, which includes hemorrhagic components, located near the midbrain and obstructing the aqueduct.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_020",
+    "image": "sample_020.jpg",
+    "text": "What does the image visually represent?\n<image>",
+    "gpt_answer": "The image likely consists of histograms displaying pre- and post-operative measurements of vertical and horizontal distances. Additionally, it may include visual representations showing absolute and relative gains in these distances.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_089",
+    "image": "sample_089.jpg",
+    "text": "What staining techniques are used in the image, and what do they highlight?\n<image>",
+    "gpt_answer": "The image showcases different staining techniques such as Hematoxylin and Eosin (H&E) stain, Acid-fuchsin orange-G stain, and Elastica Van Gieson's stain. These techniques highlight specific features of tissues. For example, H&E stain is commonly used to show general cellular and structural details, while Acid-fuchsin orange-G stain may highlight necrotic features. Elastica Van Gieson's stain is used to identify elastic fibers and structural integrity, with preserved lamina elastica typically stained black.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_051",
+    "image": "sample_051.jpg",
+    "text": "What does the Grad-CAM image show visually?\n<image>",
+    "gpt_answer": "The Grad-CAM image visually highlights areas of attention or focus within the original image where the model concentrated during classification. These areas are typically represented by varying intensities of color, indicating the degree of attention the model gave to specific regions within the image.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_091",
+    "image": "sample_091.jpg",
+    "text": "What visual pattern is highlighted in the image?\n<image>",
+    "gpt_answer": "The image highlights a \"crazy-paving\" pattern, which is a term often used to describe a specific appearance that may involve irregular lines or patches across the lung fields.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_039",
+    "image": "sample_039.jpg",
+    "text": "What does the image likely depict in terms of visual aspects?\n<image>",
+    "gpt_answer": "The image likely shows a material or object made of resin with translucency and flexibility. It may highlight details like the resin's texture, transparency, or how it can be manipulated or injected with composite resin.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_043",
+    "image": "sample_043.jpg",
+    "text": "What does the intraoperative view show in part A of the image?\n<image>",
+    "gpt_answer": "Part A of the image appears to show the pancreatic remnant situated near the gastric lumen during a posterior gastrotomy. The main pancreatic duct has been stented with a catheter to aid in the procedure.",
+    "domain": "gross"
+  },
+  {
+    "id": "sample_083",
+    "image": "sample_083.jpg",
+    "text": "What does the foreign object look like in the image?\n<image>",
+    "gpt_answer": "The foreign object in the image appears to be shaped like the letter \"L\" and is located in the left bronchial tree.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_001",
+    "image": "sample_001.jpg",
+    "text": "What does the image likely focus on?\n<image>",
+    "gpt_answer": "The image likely focuses on microscopic views of the cuticle of *Ascaridia galli* (a parasitic nematode) after being exposed to different plant extracts. It seems to highlight structural damage or changes to the cuticle layer under specific conditions.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_100",
+    "image": "sample_100.jpg",
+    "text": "What might the image show regarding the different grades of the Kanematsu classification?\n<image>",
+    "gpt_answer": "The image likely shows three distinct radiographic representations corresponding to the three grades of the Kanematsu classification. Grade I might show a localized widening of the epiphyseal plate in the lateral area. Grade II might display a more generalized widening of the epiphyseal plate along with signs of demineralization in the metaphysis. Grade III might depict a slipped epiphysis, which could involve a noticeable displacement of the epiphyseal region.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_025",
+    "image": "sample_025.jpg",
+    "text": "What might be visible in the image based on the description?\n<image>",
+    "gpt_answer": "The image might show a head CT scan with a hypodense area in the right frontal periventricular region. This could appear as a lighter or less dense region compared to surrounding tissues.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_050",
+    "image": "sample_050.jpg",
+    "text": "What types of tissues or tumors are displayed in the image?\n<image>",
+    "gpt_answer": "The image displays a variety of tissue types, including normal tissue, benign tumors, and malignant tumors. Examples of benign tumors include oncocytoma and angiomyolipoma, while examples of malignant tumors include papillary renal cell carcinoma, clear cell renal cell carcinoma, and chromophobe renal cell carcinoma.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_040",
+    "image": "sample_040.jpg",
+    "text": "What does the image show regarding the thoracostomy window?\n<image>",
+    "gpt_answer": "The image seems to depict the creation, progression, and healing of a modified thoracostomy window. It shows the location of the window at the 5th intercostal space, the removal of a section of the rib, the placement of a soft tissue retractor to keep the window open and protect the wound, and the eventual spontaneous closure of the window over time.",
+    "domain": "gross"
+  },
+  {
+    "id": "sample_063",
+    "image": "sample_063.jpg",
+    "text": "What can be observed in the visceral adipose tissue of zebrafish in the control group?\n<image>",
+    "gpt_answer": "In the control groups, the visceral adipose tissue varies. For control group 1, there appears to be minimal or no significant fatty tissue present. In control group 2, there is an accumulation of unilocular adipocytes involving organs in the abdominal cavity, with macrophages being present.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_023",
+    "image": "sample_023.jpg",
+    "text": "What does the incision in the image seem to focus on?\n<image>",
+    "gpt_answer": "The image likely shows a posteromedial incision, which is positioned on the medial (inner) aspect of a structure, such as a joint or limb. This incision is typically made to access deeper tissues for procedures like the inside-out suture technique.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_016",
+    "image": "sample_016.jpg",
+    "text": "What types of bone structures are visible in the image?\n<image>",
+    "gpt_answer": "The image appears to show medullary bone (trabecular or spongy bone) with predominantly laminar trabeculae. These trabeculae are separated by intertrabecular spaces filled with basophilic amorphous material and a dense, richly vascular fibrous stroma.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_049",
+    "image": "sample_049.jpg",
+    "text": "What can be observed about the distribution of the microspheres in the tissue?\n<image>",
+    "gpt_answer": "The image shows that the microspheres (165HoMSs), which appear gray–purple, are distributed within specific structures in the tissue. They are visible in areas such as lymphatic lumens, interstitial lumens, and neoplastic ducts. The distribution suggests that the microspheres have lodged in both pre-existing and newly formed spaces within the tissue.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_090",
+    "image": "sample_090.jpg",
+    "text": "What type of imaging does the figure represent?\n<image>",
+    "gpt_answer": "The image represents a cardiac MRI, which is a type of imaging used to examine the structure and function of the heart in detail.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_054",
+    "image": "sample_054.jpg",
+    "text": "What differences can be seen in the MRI images before and after adjustments were made to reduce motion artifacts?\n<image>",
+    "gpt_answer": "The initial MRI images (A, B, C) are likely to show heavy motion artifacts, which might appear as blurring, streaking, or distortion, making it difficult to clearly visualize the brain structures. After the adjustments were made, the repeated sequence images (D, E, F) would show significant improvement in image quality, with the motion artifacts reduced or eliminated, allowing for clearer and more precise visualization of the brain's anatomical details.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_095",
+    "image": "sample_095.jpg",
+    "text": "What is visually noticeable in the CT scan image?\n<image>",
+    "gpt_answer": "The CT scan image shows multiple large air-filled cysts located in the left lower lobe of the lung. These cysts appear well-defined, and one of them is noted to have a maximum diameter of 60 mm.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_052",
+    "image": "sample_052.jpg",
+    "text": "What can be observed in the shoulder radiograph image?\n<image>",
+    "gpt_answer": "In the radiograph image of the shoulder, there might be visible signs of calcific tendinitis in the rotator cuff area. This could appear as calcifications or deposits in the soft tissues around the shoulder joint. The image likely focuses on the left shoulder to assess the presence of these calcifications and confirm the diagnosis.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_053",
+    "image": "sample_053.jpg",
+    "text": "What might the image show in terms of changes in calcium deposits?\n<image>",
+    "gpt_answer": "The image likely illustrates a shoulder radiograph where there is a noticeable reduction in calcium deposits compared to a previous image. This could be seen as a decrease in the size, density, or visibility of the deposits in the affected area.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_062",
+    "image": "sample_062.jpg",
+    "text": "What does the image focus on visually?\n<image>",
+    "gpt_answer": "The image focuses on the left big toe's interphalangeal (IP) joint, likely showing an intraoperative fluoroscopic view. It demonstrates the application of a varus stress test, which is likely meant to assess the stability of the joint and the lateral collateral ligament following surgical repair.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_032",
+    "image": "sample_032.jpg",
+    "text": "What magnifications are used in the histopathological examination?\n<image>",
+    "gpt_answer": "The image includes views at various magnifications: low-power magnification (4x objective), intermediate magnification (10x-20x objective), and high-power magnification (40x objective).",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_094",
+    "image": "sample_094.jpg",
+    "text": "What does the chest radiograph show in the newborn's lungs?\n<image>",
+    "gpt_answer": "The chest radiograph shows multiple small air-filled cysts located in the newborn's right upper lobe and right lower lobe. These findings suggest a condition consistent with type 2 CPAM.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_009",
+    "image": "sample_009.jpg",
+    "text": "What can be observed about the lungs in the image?\n<image>",
+    "gpt_answer": "The chest X-ray shows that both lungs have near-complete opacification, which could indicate significant involvement of the lung tissue. There are also multiple diffused areas of interstitial–alveolar involvement, predominantly in the perihilar regions of both lungs.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_092",
+    "image": "sample_092.jpg",
+    "text": "What are the visual indicators of the arteries in the image?\n<image>",
+    "gpt_answer": "The image likely depicts an abdominal CT angiography with contrast enhancement, showing the superior mesenteric artery and the celiac trunk. The arteries are probably highlighted with contrast, making them appear bright or distinct, which suggests they are open and not obstructed.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_088",
+    "image": "sample_088.jpg",
+    "text": "What are the different types of imaging techniques used in the image?\n<image>",
+    "gpt_answer": "The image includes several different imaging techniques: sagittal T2-weighted imaging, axial T2-weighted imaging, axial FLAIR imaging, SWI (Susceptibility Weighted Imaging), DWI (Diffusion Weighted Imaging), T1-weighted multiplanar imaging, and PET imaging. Each technique provides different visual information about the brain's structure and function.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_097",
+    "image": "sample_097.jpg",
+    "text": "What does the CT scan reveal about the cysts in the right lung?\n<image>",
+    "gpt_answer": "The CT scan reveals multiple small air-filled cysts located in both the right upper lobe and the right lower lobe. These cysts vary in size, with the largest reaching a maximum diameter of 20 mm.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_057",
+    "image": "sample_057.jpg",
+    "text": "What can you tell about the visual aspects of the figure?\n<image>",
+    "gpt_answer": "Without more specific information, the visual aspects of Figure 4 are unclear. However, given that it addresses \"MA,\" the image might involve features related to a medical condition or biological process. It could include diagrams, imaging results, or graphical representations.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_048",
+    "image": "sample_048.jpg",
+    "text": "What does the image depict regarding the tissue sample?\n<image>",
+    "gpt_answer": "The image shows a photograph of the anterior side of an ex vivo tissue sample after a pancreatic tail resection with splenectomy. It includes schematic markings to indicate the estimated pancreatic resection surface, the spleen, and an approximation of the tumor.",
+    "domain": "gross"
+  },
+  {
+    "id": "sample_071",
+    "image": "sample_071.jpg",
+    "text": "What does the MRI image show regarding the left temporal lobe?\n<image>",
+    "gpt_answer": "The MRI image indicates an arteriovenous malformation (AVM) in the left temporal lobe, which has undergone radiation treatment. Additionally, peri-lesional edema and a mass effect are present in this area.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_003",
+    "image": "sample_003.jpg",
+    "text": "What can be observed about the cellular structures in the image?\n<image>",
+    "gpt_answer": "From the description of the biopsy image, it seems that the cellular structures include immature lymphocytes with abundant cytoplasm and large nuclei. Occasionally, nucleoli are visible within the nuclei, and there are some mitotic figures, which suggest active cell division. These features are consistent with neoplastic proliferation.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_069",
+    "image": "sample_069.jpg",
+    "text": "What does the original breast tumor image likely show?\n<image>",
+    "gpt_answer": "The original breast tumor image likely shows a visual representation of breast tissue with a tumor present. It might highlight distinctions between healthy tissue and areas affected by the tumor, possibly using imaging techniques like ultrasound, mammography, or another diagnostic method.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_046",
+    "image": "sample_046.jpg",
+    "text": "How many different lesions are depicted in this image?\n<image>",
+    "gpt_answer": "The image appears to show five time points, with different lesions in specific locations over the years. Lesions are observed in the posterior right lobe of the liver, in the pelvic region, and above the diaphragm near the liver. Some lesions resolve over time with treatment, while others emerge later.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_010",
+    "image": "sample_010.jpg",
+    "text": "In the image, how do the testes of control and Trappc2l−/− mice visually differ?\n<image>",
+    "gpt_answer": "In the image, the testes of control mice appear larger compared to the testes of Trappc2l−/− mice, which seem significantly reduced in size. This visual difference is indicative of changes in testis development or function.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_037",
+    "image": "sample_037.jpg",
+    "text": "What type of mass is visible in the imaging?\n<image>",
+    "gpt_answer": "The imaging shows a tectal-intraventricular mass. It appears to have multiple characteristics, such as enhancement on certain sequences, diffusion restriction, partial calcification, partial cystic components, and intermediate signal intensity on other sequences.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_064",
+    "image": "sample_064.jpg",
+    "text": "What differences might be observed between the chest X-ray and the CT scan in the first two parts of the image?\n<image>",
+    "gpt_answer": "The chest X-ray likely provides a broader, two-dimensional view of the lungs, showing extensive upper lobe consolidations. On the other hand, the CT scan offers a more detailed and three-dimensional visualization of the same consolidations, allowing for a clearer assessment of the lung structures and the extent of the involvement. CT scans typically show greater detail compared to X-rays.",
+    "domain": "gross"
+  },
+  {
+    "id": "sample_084",
+    "image": "sample_084.jpg",
+    "text": "What views are included in the CT images?\n<image>",
+    "gpt_answer": "The CT images include axial and sagittal views of the head and neck region. Additionally, there are cinematic rendering images showing right and left lateral views.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_087",
+    "image": "sample_087.jpg",
+    "text": "What differences in shape are visible in the PIT area between patients with thoracic scoliosis and those with lumbar scoliosis?\n<image>",
+    "gpt_answer": "Based on the image description, the PIT area in patients with thoracic scoliosis appears tall and slender, while in patients with lumbar or thoracolumbar scoliosis, the PIT area seems wider and lower.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_068",
+    "image": "sample_068.jpg",
+    "text": "What is meant by \"consolidations\" in the chest X-ray?\n<image>",
+    "gpt_answer": "Consolidations in a chest X-ray refer to areas in the lung where the normal air-filled spaces have been replaced by something denser, such as fluid, pus, or cellular debris. These areas often appear as opaque regions on the X-ray image, indicating a potential issue such as infection, inflammation, or other conditions affecting lung tissue.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_027",
+    "image": "sample_027.jpg",
+    "text": "What visual aspects might be shown in the image regarding electrical conduction in three-phase soil?\n<image>",
+    "gpt_answer": "The image likely includes arrows or vectors to represent the direction of electrical conduction or particle displacement. It may depict a diagram or schematic of soil layers or particles, possibly labeled to indicate phases such as solid, liquid, and gas. The diagram could include pathways or regions where electrical conduction occurs, highlighting interactions between the phases.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_059",
+    "image": "sample_059.jpg",
+    "text": "What features are visible in the image of the palate?\n<image>",
+    "gpt_answer": "The image shows an extensive and deep ulcer located on the hard and soft palate. This suggests significant tissue damage or a lesion affecting the area.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_047",
+    "image": "sample_047.jpg",
+    "text": "What abnormalities can be observed in the hips based on the radiograph?\n<image>",
+    "gpt_answer": "Based on the radiograph, abnormalities in the hips may include signs of osteoarthritis, which is often characterized by joint space narrowing, bone remodeling, or structural changes. Additionally, the left hip might show subluxation, which refers to partial dislocation, and could suggest alignment issues or secondary damage due to hip dysplasia.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_098",
+    "image": "sample_098.jpg",
+    "text": "What type of lesions are visible in the CT image of the 4-month-old girl?\n<image>",
+    "gpt_answer": "The CT image shows multiple right cystic lesions, each less than 2 cm in size. These lesions are consistent with CPAM type 2.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_015",
+    "image": "sample_015.jpg",
+    "text": "What are the main features visible in the tissue sample?\n<image>",
+    "gpt_answer": "The tissue sample shows two main features: red pulp and white pulp, which are components commonly associated with splenic tissue.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_011",
+    "image": "sample_011.jpg",
+    "text": "What does the image show regarding the catheters?\n<image>",
+    "gpt_answer": "The image seems to depict a retained fragment of a catheter in the right internal jugular (IJ) vein, highlighted by an arrow. Additionally, it shows a newly placed catheter in the left IJ vein, marked with an arrowhead.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_007",
+    "image": "sample_007.jpg",
+    "text": "What does the double hump sign indicate in the image?\n<image>",
+    "gpt_answer": "In the image, the double hump sign likely represents a structural feature observed during gonioscopy, often associated with angle closure in the eye. It may indicate a particular anatomical configuration of the iris or other structures contributing to appositional-angle closure.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_082",
+    "image": "sample_082.jpg",
+    "text": "What does the macroscopic view of the cerebellar lesion look like?\n<image>",
+    "gpt_answer": "The macroscopic view of the cerebellar lesion shows thickened folia of varying sizes. These folia appear to have a light brown rim on the periphery and a dark brown center, creating a distinct visual contrast.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_080",
+    "image": "sample_080.jpg",
+    "text": "What does the image depict regarding the progression of the patient’s condition?\n<image>",
+    "gpt_answer": "The image seems to depict the progression of a patient’s condition involving metastatic bone disease. It begins with the management of a lytic subtrochanteric metastatic lesion using debulking, cementation, and intramedullary nail fixation. Later stages show the failure of the initial implant, evidenced by an intraprosthetic fracture, eventually leading to the removal of the implant and replacement with a proximal femoral endoprosthesis.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_061",
+    "image": "sample_061.jpg",
+    "text": "What is the focus of the image?\n<image>",
+    "gpt_answer": "The image is an intraoperative fluoroscopic view focusing on the left hallux (great toe). It is used to assess the laxity of the lateral collateral ligament in the interphalangeal joint before surgical stabilization and repair.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_076",
+    "image": "sample_076.jpg",
+    "text": "How many phases are shown in the CTA images of the abdominal aorta?\n<image>",
+    "gpt_answer": "There are two phases shown in the CTA images of the abdominal aorta: the artery-phase and the venous-phase.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_072",
+    "image": "sample_072.jpg",
+    "text": "What does the HE staining highlight in the image?\n<image>",
+    "gpt_answer": "The HE staining appears to highlight the structure and morphology of muscle fibers in tissue samples. It likely provides contrast between different components, such as muscle fiber areas, enabling visualization and comparison between the model group and the control group.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_060",
+    "image": "sample_060.jpg",
+    "text": "What does the MRI image focus on?\n<image>",
+    "gpt_answer": "The MRI image focuses on the left great toe, specifically the interphalangeal joint. It highlights a tear in the proximal attachment of the lateral collateral ligament in this area.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_085",
+    "image": "sample_085.jpg",
+    "text": "What does the anterior view of the body show in the image?\n<image>",
+    "gpt_answer": "The anterior view appears to show the external surface of the body, which is bloated, with some areas exhibiting skin slippage.",
+    "domain": "gross"
+  },
+  {
+    "id": "sample_026",
+    "image": "sample_026.jpg",
+    "text": "What does the image illustrate regarding the tibia?\n<image>",
+    "gpt_answer": "The image appears to illustrate measurement methods related to the tibia. It likely shows the medial posterior tibial slope (MPTS) and includes lines and angles used to define and measure this slope. There seems to be a focus on anatomical reference points, such as the tibial bone axis and the medial tibial plateau.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_038",
+    "image": "sample_038.jpg",
+    "text": "How does the tumor appear to progress in the image?\n<image>",
+    "gpt_answer": "The image seems to show serial post-contrast MRI scans capturing the tumor's progression over time. Initially, the tumor appears to grow, as seen in the earlier scans. This growth might also be associated with ventricular shunting. After a craniotomy and tumor debulking, the tumor size likely decreases temporarily. However, subsequent images likely show continued tumor growth before a later response to radiation treatment, with a reduction in tumor size.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_018",
+    "image": "sample_018.jpg",
+    "text": "What steps are shown in the image series?\n<image>",
+    "gpt_answer": "The image series appears to show three distinct steps. In the first step (A), barriers are placed in the area for guided bone regeneration (GBR). In the second step (B), the barriers are removed after the regeneration process. In the third step (C), implants are placed in the GBR area.",
+    "domain": "histology"
+  },
+  {
+    "id": "sample_045",
+    "image": "sample_045.jpg",
+    "text": "What markers are used in the image to identify specific brain structures or boundaries?\n<image>",
+    "gpt_answer": "The image uses tyrosine hydroxylase (TH), NeuN, and Calbindin (Calb) immunohistochemistry as markers. Calbindin, in particular, is used to delineate critical neuromeric boundaries within the brain.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_078",
+    "image": "sample_078.jpg",
+    "text": "What part of the shoulder does the image focus on?\n<image>",
+    "gpt_answer": "The image focuses on the left shoulder, particularly the posterior belly of the deltoid muscle and the posterior muscles of the rotator cuff.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_041",
+    "image": "sample_041.jpg",
+    "text": "What does the image show about lung inflation?\n<image>",
+    "gpt_answer": "The image is described as a coronal CT follow-up, and it shows complete lung inflation. This suggests the lung appears fully expanded without any visible collapse or abnormalities.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_028",
+    "image": "sample_028.jpg",
+    "text": "What does the MBP stain in the image likely highlight?\n<image>",
+    "gpt_answer": "The MBP stain in the image likely highlights areas of myelination in the brain, as myelin basic protein is associated with the myelin sheath surrounding axons. Regions with higher optical density would indicate a greater degree of myelination.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_013",
+    "image": "sample_013.jpg",
+    "text": "What does the abdominal CT scan reveal about the left adrenal gland?\n<image>",
+    "gpt_answer": "The abdominal CT scan reveals a soft tissue density nodule in the left adrenal gland. The nodule is described as having a specific size and showing obvious and continuous uniform enhancement during the arterial, venous, and delayed phases of contrast-enhanced imaging.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_022",
+    "image": "sample_022.jpg",
+    "text": "\n<image>",
+    "gpt_answer": "",
+    "domain": "gross"
+  },
+  {
+    "id": "sample_065",
+    "image": "sample_065.jpg",
+    "text": "What features might be visible in the CT angiogram of the abdomen?\n<image>",
+    "gpt_answer": "The image likely shows diffuse thickening of the colon wall with areas of enhancement, which could suggest inflammation or infection. There might also be visible fluid accumulation in the abdomen and pelvis (ascites), as well as evidence of small bowel intussusception, possibly located in the left upper quadrant.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_044",
+    "image": "sample_044.jpg",
+    "text": "What is the difference between the views in panels A and B of the image?\n<image>",
+    "gpt_answer": "Panel A shows a cross-sectional view of the dataset that appears to have aliasing artifacts, as indicated by the red arrows in the image. Panel B, on the other hand, shows the same view but reconstructed using a technique that removes the artifacts visible in Panel A.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_008",
+    "image": "sample_008.jpg",
+    "text": "What does the ultrasound biomicroscopy (UBM) image of the eye likely show?\n<image>",
+    "gpt_answer": "The ultrasound biomicroscopy (UBM) image likely shows the structural details of the eye, such as the anterior segment and the angle between the cornea and the iris. In this case, it is mentioned that the image shows a closed angle, 360-degree anterior rotation of the ciliary body, absence of the ciliary sulcus, and iridolenticular contact.",
+    "domain": "ct_scan"
+  },
+  {
+    "id": "sample_079",
+    "image": "sample_079.jpg",
+    "text": "What does the CT image depict in the axial view?\n<image>",
+    "gpt_answer": "The CT image in the axial view seems to show a large acute hematoma located in the left frontal region, with an extension into the ventricles.",
+    "domain": "mri"
+  },
+  {
+    "id": "sample_073",
+    "image": "sample_073.jpg",
+    "text": "What does the chest X-ray in the image show?\n<image>",
+    "gpt_answer": "The chest X-ray in the image shows pulmonary edema, which is indicated by increased opacity in the lungs.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_067",
+    "image": "sample_067.jpg",
+    "text": "What part of the eye is being scanned in the image?\n<image>",
+    "gpt_answer": "The image involves scanning the macular area of the eye.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_055",
+    "image": "sample_055.jpg",
+    "text": "What does the orientation of the probe marker suggest in the image?\n<image>",
+    "gpt_answer": "The orientation of the probe marker toward the patient’s head in the image likely suggests that the ultrasound probe was positioned to align with anatomical landmarks in a cranial direction. This helps ensure consistency in imaging and interpretation during the procedure.",
+    "domain": "chest_xray"
+  },
+  {
+    "id": "sample_021",
+    "image": "sample_021.jpg",
+    "text": "What does the image depict in terms of procedure steps?\n<image>",
+    "gpt_answer": "The image outlines the key steps of a ureteroplasty procedure using a buccal mucosa graft. It starts with the positioning of trocars, followed by the mobilization and excision of the narrowed ureter segment. It then shows measurement of the defect, suturing of the posterior ureter wall, and finally, integration of the buccal mucosa graft with the anterior ureter wall.",
+    "domain": "gross"
+  }
+]

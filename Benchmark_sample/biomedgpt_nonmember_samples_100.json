@@ -1,0 +1,702 @@
+[
+  {
+    "id": "sample_024",
+    "image": "sample_024.jpg",
+    "membership": "non-member",
+    "text": "What is considered to culminate in necrosis if the injurious stimulus is not removed, by convention?",
+    "answer": "1|!+reversible injury"
+  },
+  {
+    "id": "sample_079",
+    "image": "sample_079.jpg",
+    "membership": "non-member",
+    "text": "What are shown?",
+    "answer": "1|!+apoptotic cells in colonic epithelium"
+  },
+  {
+    "id": "sample_080",
+    "image": "sample_080.jpg",
+    "membership": "non-member",
+    "text": "Are the areas of white chalky deposits shown?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_083",
+    "image": "sample_083.jpg",
+    "membership": "non-member",
+    "text": "Was a gravid uterus removed for postpartum bleeding?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_037",
+    "image": "sample_037.jpg",
+    "membership": "non-member",
+    "text": "What is surrounded by multiple multinucleate giant cells,  epithelioid cells,  and lymphocytes?",
+    "answer": "1|!+an area of central necrosis"
+  },
+  {
+    "id": "sample_069",
+    "image": "sample_069.jpg",
+    "membership": "non-member",
+    "text": "What is characterized by vasodilation, congestion, and edema?",
+    "answer": "1|!+the immediate reaction"
+  },
+  {
+    "id": "sample_070",
+    "image": "sample_070.jpg",
+    "membership": "non-member",
+    "text": "Is the immediate reaction characterized by an inflammatory infiltrate rich in eosinophils,  neutrophils,  and T cells?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_076",
+    "image": "sample_076.jpg",
+    "membership": "non-member",
+    "text": "What has been termed cystic hygroma?",
+    "answer": "1|!+fluid accumulation particularly prominent in the soft tissues of the neck"
+  },
+  {
+    "id": "sample_097",
+    "image": "sample_097.jpg",
+    "membership": "non-member",
+    "text": "What is the  poorly cohesive tumor in the retina seen abutting?",
+    "answer": "1|!+the optic nerve"
+  },
+  {
+    "id": "sample_098",
+    "image": "sample_098.jpg",
+    "membership": "non-member",
+    "text": "Is the poorly cohesive tumor in the retina seen abutting the optic nerve?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_084",
+    "image": "sample_084.jpg",
+    "membership": "non-member",
+    "text": "Was focal anaplasia present in other areas within this Wilms tumor,  characterized by cells with hyperchromatic,  pleomorphic nuclei,  and an abnormal mitosis center of field?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_085",
+    "image": "sample_085.jpg",
+    "membership": "non-member",
+    "text": "Are FISH using a fluorescein-labeled cosmid probe for n-myc on a tissue section containing neuroblastoma associated with specific molecular lesions?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_019",
+    "image": "sample_019.jpg",
+    "membership": "non-member",
+    "text": "What does not occur in the absence of appropriate T-cell-mediated immunity?",
+    "answer": "1|!+granulomatous host response"
+  },
+  {
+    "id": "sample_020",
+    "image": "sample_020.jpg",
+    "membership": "non-member",
+    "text": "What does mycobacterium avium infection in a duodenal biopsy from a patient with AIDS show?",
+    "answer": "1|!+massive intracellular macrophage infection with acid-fast organisms"
+  },
+  {
+    "id": "sample_090",
+    "image": "sample_090.jpg",
+    "membership": "non-member",
+    "text": "What is composed of fibrous plaques?",
+    "answer": "1|!+aorta with mild atherosclerosis"
+  },
+  {
+    "id": "sample_091",
+    "image": "sample_091.jpg",
+    "membership": "non-member",
+    "text": "What is aorta with mild atherosclerosis composed of?",
+    "answer": "1|!+fibrous plaques"
+  },
+  {
+    "id": "sample_018",
+    "image": "sample_018.jpg",
+    "membership": "non-member",
+    "text": "Did periodic acid-schiff demonstrate sheets of plump,  proliferating spindle cells and slitlike vascular spaces?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_025",
+    "image": "sample_025.jpg",
+    "membership": "non-member",
+    "text": "Is a pacemaker presented incidentally in the right ventricle?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_046",
+    "image": "sample_046.jpg",
+    "membership": "non-member",
+    "text": "What is prominent hooding with?",
+    "answer": "1|!+prolapse of the posterior mitral leaflet into the left atrium"
+  },
+  {
+    "id": "sample_062",
+    "image": "sample_062.jpg",
+    "membership": "non-member",
+    "text": "Is the pattern of staining of anti-centromere antibodies evident?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_044",
+    "image": "sample_044.jpg",
+    "membership": "non-member",
+    "text": "What does higher magnification show in the center?",
+    "answer": "1|!+an irreversibly sickled cell"
+  },
+  {
+    "id": "sample_036",
+    "image": "sample_036.jpg",
+    "membership": "non-member",
+    "text": "What shows a hyper-segmented neutrophil with a six-lobed nucleus?",
+    "answer": "1|!+a peripheral blood smear "
+  },
+  {
+    "id": "sample_052",
+    "image": "sample_052.jpg",
+    "membership": "non-member",
+    "text": "Are bite cells similar to the one in this smear seen at this stage,  associated with regeneration and repair?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_007",
+    "image": "sample_007.jpg",
+    "membership": "non-member",
+    "text": "Does advanced organizing pneumonia  feature transformation of exudates to fibromyxoid masses infiltrated by macrophages and fibroblasts?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_099",
+    "image": "sample_099.jpg",
+    "membership": "non-member",
+    "text": "What does the histologic appearance demonstrate?",
+    "answer": "1|!+small"
+  },
+  {
+    "id": "sample_008",
+    "image": "sample_008.jpg",
+    "membership": "non-member",
+    "text": "What does a Masson trichrome preparation show?",
+    "answer": "1|!+complete replacement of virtually all glomeruli by blue-staining collagen"
+  },
+  {
+    "id": "sample_009",
+    "image": "sample_009.jpg",
+    "membership": "non-member",
+    "text": "Does there show complete replacement of virtually all glomeruli by blue-staining collagen?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_094",
+    "image": "sample_094.jpg",
+    "membership": "non-member",
+    "text": "What do only a few areas of pale squamous mucosa remain within?",
+    "answer": "1|!+the predominantly metaplastic"
+  },
+  {
+    "id": "sample_001",
+    "image": "sample_001.jpg",
+    "membership": "non-member",
+    "text": "What is composed of nests of malignant cells that partially recapitulate the stratified organization of squamous epithelium?",
+    "answer": "1|!+squamous cell carcinoma"
+  },
+  {
+    "id": "sample_013",
+    "image": "sample_013.jpg",
+    "membership": "non-member",
+    "text": "Are spiral-shaped Helicobacter pylori bacilli highlighted in this Warthin-Starry silver stain?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_014",
+    "image": "sample_014.jpg",
+    "membership": "non-member",
+    "text": "Are iron deposits shown by a special staining process abundant within surface mucus?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_100",
+    "image": "sample_100.jpg",
+    "membership": "non-member",
+    "text": "Is an arteriole markedly thickened?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_056",
+    "image": "sample_056.jpg",
+    "membership": "non-member",
+    "text": "Are acute tubular epithelial cell injury with blebbing at the luminal pole,  detachment of tubular cells from their underlying basement membranes,  and granular present within the colon wall?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_061",
+    "image": "sample_061.jpg",
+    "membership": "non-member",
+    "text": "Is a bile duct undergoing degeneration entrapped in a dense,  onion-skin concentric scar?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_063",
+    "image": "sample_063.jpg",
+    "membership": "non-member",
+    "text": "What replaced most of the right hepatic lobe in a noncirrhotic liver?",
+    "answer": "1|!+neoplasm"
+  },
+  {
+    "id": "sample_005",
+    "image": "sample_005.jpg",
+    "membership": "non-member",
+    "text": "Where is carcinomatous tissue seen ?",
+    "answer": "1|!+on the posterior aspect"
+  },
+  {
+    "id": "sample_096",
+    "image": "sample_096.jpg",
+    "membership": "non-member",
+    "text": "What is acute epididymitis caused by?",
+    "answer": "1|!+gonococcal infection"
+  },
+  {
+    "id": "sample_004",
+    "image": "sample_004.jpg",
+    "membership": "non-member",
+    "text": "Is the epithelium above the intact basement membrane delineated from the residual normocellular gland on the upper right in this low-power view?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_021",
+    "image": "sample_021.jpg",
+    "membership": "non-member",
+    "text": "Does the renal glomerulus show markedly thickend glomerular basement membrane in a diabetic?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_040",
+    "image": "sample_040.jpg",
+    "membership": "non-member",
+    "text": "Is diffuse hyperplasia of the adrenal gland contrasted with a normal adrenal gland?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_041",
+    "image": "sample_041.jpg",
+    "membership": "non-member",
+    "text": "How was the abnormal gland?",
+    "answer": "1|!+from a patient with acth-dependent cushing syndrome"
+  },
+  {
+    "id": "sample_027",
+    "image": "sample_027.jpg",
+    "membership": "non-member",
+    "text": "What did bilateral adrenal hemorrhage in an infant with overwhelming sepsis result in?",
+    "answer": "1|!+acute adrenal insufficiency"
+  },
+  {
+    "id": "sample_028",
+    "image": "sample_028.jpg",
+    "membership": "non-member",
+    "text": "What is discernible in this photomicrograph?",
+    "answer": "1|!+little residual cortical architecture"
+  },
+  {
+    "id": "sample_029",
+    "image": "sample_029.jpg",
+    "membership": "non-member",
+    "text": "What were grossly hemorrhagic and shrunken at autopsy?",
+    "answer": "1|!+the adrenal glands"
+  },
+  {
+    "id": "sample_073",
+    "image": "sample_073.jpg",
+    "membership": "non-member",
+    "text": "What is composed of sheets of small round cells with small amounts of clear cytoplasm?",
+    "answer": "1|!+ewing sarcoma"
+  },
+  {
+    "id": "sample_038",
+    "image": "sample_038.jpg",
+    "membership": "non-member",
+    "text": "Is the aneurysmal bone cyst with blood-filled cystic space surrounded by a fibrous wall containing proliferating fibroblasts,  reactive woven bone,  and osteoclast-type giant cells?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_042",
+    "image": "sample_042.jpg",
+    "membership": "non-member",
+    "text": "What is composed of curvilinear trabeculae of woven bone that lack conspicuous osteoblastic rimming and arise in a background of fibrous tissue?",
+    "answer": "1|!+fibrous dysplasia"
+  },
+  {
+    "id": "sample_006",
+    "image": "sample_006.jpg",
+    "membership": "non-member",
+    "text": "Did a wide-eyed,  staring gaze,  caused by overactivity of the sympathetic nervous system,  show mostly small,  blue,  primitive-appearing tumor cells?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_010",
+    "image": "sample_010.jpg",
+    "membership": "non-member",
+    "text": "Are metastatic lesions distinguished grossly from most primary central nervous system tumors by their multicentricity and well-demarcated margins?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_003",
+    "image": "sample_003.jpg",
+    "membership": "non-member",
+    "text": "Is the cytoplasm identified by homogeneous, eosinophilic cytoplasm?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_064",
+    "image": "sample_064.jpg",
+    "membership": "non-member",
+    "text": "Are the outline of tubules still maintained?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_065",
+    "image": "sample_065.jpg",
+    "membership": "non-member",
+    "text": "Does necrosis show cells with intensely eosinophilic cytoplasm of tubular cells?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_066",
+    "image": "sample_066.jpg",
+    "membership": "non-member",
+    "text": "What are the whorls composed of?",
+    "answer": "1|!+smooth muscle cells and fibroblasts"
+  },
+  {
+    "id": "sample_059",
+    "image": "sample_059.jpg",
+    "membership": "non-member",
+    "text": "Do apoptosis show apple-green birefringence?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_051",
+    "image": "sample_051.jpg",
+    "membership": "non-member",
+    "text": "Does amyloid cast in the tubular lumina, and in the arterial wall producing luminal narrowing?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_057",
+    "image": "sample_057.jpg",
+    "membership": "non-member",
+    "text": "Where the deposition is extensive causing compression and pressure atrophy of hepatocytes?",
+    "answer": "1|!+in the space of disse"
+  },
+  {
+    "id": "sample_058",
+    "image": "sample_058.jpg",
+    "membership": "non-member",
+    "text": "Does strands show apple-green birefringence?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_017",
+    "image": "sample_017.jpg",
+    "membership": "non-member",
+    "text": "Is there increased fibrosis in the red pulp, capsule and the trabeculae?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_077",
+    "image": "sample_077.jpg",
+    "membership": "non-member",
+    "text": "Does infarcted area show ghostal veoli filled with blood?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_078",
+    "image": "sample_078.jpg",
+    "membership": "non-member",
+    "text": "Does the necrosed area on right side of the field show ghostal veoli filled with blood?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_035",
+    "image": "sample_035.jpg",
+    "membership": "non-member",
+    "text": "Are the nuclei predominantly seen in lymph nodes and throughout lung parenchyma?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_039",
+    "image": "sample_039.jpg",
+    "membership": "non-member",
+    "text": "Are a wedge-shaped shrunken area of pale colour non-caseating epithelioid cell granulomas which have paucity of lymphocytes?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_026",
+    "image": "sample_026.jpg",
+    "membership": "non-member",
+    "text": "Does adp represent cell cycle for permanent cells?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_067",
+    "image": "sample_067.jpg",
+    "membership": "non-member",
+    "text": "Are the incised wound as well as suture track on either side filled with blood clot?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_068",
+    "image": "sample_068.jpg",
+    "membership": "non-member",
+    "text": "What at around 7th day results in scar tissue at the sites of incision and suture track?",
+    "answer": "1|!+removal of suture"
+  },
+  {
+    "id": "sample_043",
+    "image": "sample_043.jpg",
+    "membership": "non-member",
+    "text": "What is contrasted with normal basal polarity in columnar epithelium?",
+    "answer": "1|!+microscopic appearance of loss of nuclear polarity"
+  },
+  {
+    "id": "sample_033",
+    "image": "sample_033.jpg",
+    "membership": "non-member",
+    "text": "What are viral rna genome as well as reverse transcriptase released into?",
+    "answer": "1|!+the cytosol"
+  },
+  {
+    "id": "sample_093",
+    "image": "sample_093.jpg",
+    "membership": "non-member",
+    "text": "What does the smear show?",
+    "answer": "1|!+koilocytes having abundant vacuolated cytoplasm and nuclear enlargement  "
+  },
+  {
+    "id": "sample_011",
+    "image": "sample_011.jpg",
+    "membership": "non-member",
+    "text": "What does the cytoplasm contain?",
+    "answer": "1|!+progressively less rna and more haemoglobin"
+  },
+  {
+    "id": "sample_081",
+    "image": "sample_081.jpg",
+    "membership": "non-member",
+    "text": "What aspirate shows micronormoblastic erythropoiesis?",
+    "answer": "1|!+examination of bone marrow"
+  },
+  {
+    "id": "sample_095",
+    "image": "sample_095.jpg",
+    "membership": "non-member",
+    "text": "When do these rigid spherical cells lose their cell membrane further?",
+    "answer": "1|!+during passage through the spleen"
+  },
+  {
+    "id": "sample_086",
+    "image": "sample_086.jpg",
+    "membership": "non-member",
+    "text": "What is accompanied with late precursors of myeloid series?",
+    "answer": "1|!+peripheral blood film showing marked neutrophilic leucocytosis"
+  },
+  {
+    "id": "sample_087",
+    "image": "sample_087.jpg",
+    "membership": "non-member",
+    "text": "Are the mature red cells higher as demonstrated by this cytochemical stain?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_055",
+    "image": "sample_055.jpg",
+    "membership": "non-member",
+    "text": "What is seen in hypertension?",
+    "answer": "1|!+three forms of arteriolosclerosis"
+  },
+  {
+    "id": "sample_045",
+    "image": "sample_045.jpg",
+    "membership": "non-member",
+    "text": "What is Stanford type B limited to?",
+    "answer": "1|!+descending aorta"
+  },
+  {
+    "id": "sample_060",
+    "image": "sample_060.jpg",
+    "membership": "non-member",
+    "text": "Is weight of the heart increased?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_022",
+    "image": "sample_022.jpg",
+    "membership": "non-member",
+    "text": "Is there patchy myocardial fibrosis, especially around small blood vessels in the interstitium?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_023",
+    "image": "sample_023.jpg",
+    "membership": "non-member",
+    "text": "Is an intimal patchy myocardial fibrosis, especially around small blood vessels in the interstitium?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_088",
+    "image": "sample_088.jpg",
+    "membership": "non-member",
+    "text": "Is the section of the mitral valve seen?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_015",
+    "image": "sample_015.jpg",
+    "membership": "non-member",
+    "text": "Are particles at the end of the smear seen surrounding respiratory bronchioles?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_016",
+    "image": "sample_016.jpg",
+    "membership": "non-member",
+    "text": "Are large parts of the lung parenchyma replaced by multiple, variable-sized, circumscribed nodular masses which are grey-white in colour?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_047",
+    "image": "sample_047.jpg",
+    "membership": "non-member",
+    "text": "Where is the specimen of small intestine shown?",
+    "answer": "1|!+in longitudinal section"
+  },
+  {
+    "id": "sample_048",
+    "image": "sample_048.jpg",
+    "membership": "non-member",
+    "text": "Is the specimen of small intestine shown in longitudinal section along with a segment in cross section?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_049",
+    "image": "sample_049.jpg",
+    "membership": "non-member",
+    "text": "What shows increased mesenteric fat, thickened wall and narrow lumen?",
+    "answer": "1|!+external surface"
+  },
+  {
+    "id": "sample_053",
+    "image": "sample_053.jpg",
+    "membership": "non-member",
+    "text": "Is the wall of intestine in the area of narrowed lumen thickened?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_054",
+    "image": "sample_054.jpg",
+    "membership": "non-member",
+    "text": "Does a few fibre cells and caudate cells show caseating epithelioid cell granulomas in the intestinal wall?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_050",
+    "image": "sample_050.jpg",
+    "membership": "non-member",
+    "text": "What left out in their place, high lighted by reticulin stain?",
+    "answer": "1|!+collapsed reticulin framework"
+  },
+  {
+    "id": "sample_031",
+    "image": "sample_031.jpg",
+    "membership": "non-member",
+    "text": "What shows three layers in the wall of hydatid cyst?",
+    "answer": "1|!+microscopy"
+  },
+  {
+    "id": "sample_032",
+    "image": "sample_032.jpg",
+    "membership": "non-member",
+    "text": "How does inbox in the right photomicrograph show a scolex?",
+    "answer": "1|!+with a row of hooklets"
+  },
+  {
+    "id": "sample_034",
+    "image": "sample_034.jpg",
+    "membership": "non-member",
+    "text": "Does thickness and intensity of colour of arrows on left side of figure correspond to extent of metabolic pathway followed ADH = alcohol dehydrogenase ; ALDH or ACDH = hepatic acetaldehyde dehydrogenase ; NAD = nicotinamide adenine dinucleotide ; NADH = r",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_074",
+    "image": "sample_074.jpg",
+    "membership": "non-member",
+    "text": "Is there penetration of epithelium-lined spaces into the gallbladder wall in an area?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_082",
+    "image": "sample_082.jpg",
+    "membership": "non-member",
+    "text": "Does the basement membrane material protrude?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_012",
+    "image": "sample_012.jpg",
+    "membership": "non-member",
+    "text": "What are the tubules surrounded by?",
+    "answer": "1|!+abundant fibrous tissue and chronic interstitial inflammatory reaction"
+  },
+  {
+    "id": "sample_075",
+    "image": "sample_075.jpg",
+    "membership": "non-member",
+    "text": "Is diagrammatic representation of pathologic changes in chronic hepatitis present in it?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_089",
+    "image": "sample_089.jpg",
+    "membership": "non-member",
+    "text": "Are uclear features of malignant cells in malignant melanoma-pleomorphism, anisonucleosis, still recognisable as of transitional origin and show features of anaplasia?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_092",
+    "image": "sample_092.jpg",
+    "membership": "non-member",
+    "text": "Does the anorectal margin show a very large multilocular cyst without papillae?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_002",
+    "image": "sample_002.jpg",
+    "membership": "non-member",
+    "text": "Is there mild epithelial hyperplasia in terminal ducts?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_071",
+    "image": "sample_071.jpg",
+    "membership": "non-member",
+    "text": "Does 2,3-bpg and co2 show a tumour extending up to nipple and areola?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_072",
+    "image": "sample_072.jpg",
+    "membership": "non-member",
+    "text": "Does Cut surface show a grey white firm tumour extending irregularly into adjacent breast parenchyma?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_030",
+    "image": "sample_030.jpg",
+    "membership": "non-member",
+    "text": "Does the stratum corneum around the hair follicle show presence of numerous arthrospores and hyphae?",
+    "answer": "1|!+yes"
+  }
+]

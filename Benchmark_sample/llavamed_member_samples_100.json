@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "sample_012",
+    "image": "sample_012.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of tissue is shown in the image?",
+    "gpt_answer": "The image shows a histopathological section of tissue, which has been stained with hematoxylin and eosin (H&E). The tissue appears to be affected by hemorrhagic necrosis."
+  },
+  {
+    "id": "sample_026",
+    "image": "sample_026.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat organ is in the hernia sac?",
+    "gpt_answer": "The organ in the hernia sac is the pancreas."
+  },
+  {
+    "id": "sample_063",
+    "image": "sample_063.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main focus of the CT images?\n<image>",
+    "gpt_answer": "The main focus of the CT images is to show the changes in pulmonary metastasis and left axillary lymph node metastasis before and after nivolumab administration."
+  },
+  {
+    "id": "sample_077",
+    "image": "sample_077.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What does the white arrow point to?\n<image>",
+    "gpt_answer": "The white arrow in the image points to a large right-sided tension pneumothorax."
+  },
+  {
+    "id": "sample_052",
+    "image": "sample_052.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the chest X-ray?\n<image>",
+    "gpt_answer": "The main finding in the chest X-ray is the presence of hyperostosis in the clavicles, particularly on the medial side, and in the bilateral ribs."
+  },
+  {
+    "id": "sample_044",
+    "image": "sample_044.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of imaging technique is used in this figure?\n<image>",
+    "gpt_answer": "The imaging technique used in this figure is magnetic resonance imaging (MRI)."
+  },
+  {
+    "id": "sample_053",
+    "image": "sample_053.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the CT scan?",
+    "gpt_answer": "The main finding in the thorax-abdominal CT scan is a diaphragmatic herniation on the left side, with the dilated transverse and descending colon malpositioned in the chest."
+  },
+  {
+    "id": "sample_076",
+    "image": "sample_076.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of imaging technique is used in this figure?",
+    "gpt_answer": "The imaging technique used in this figure is computed tomography angiography (CTA)."
+  },
+  {
+    "id": "sample_038",
+    "image": "sample_038.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the black arrow pointing to?\n<image>",
+    "gpt_answer": "The black arrow in the chest X-ray is pointing to the feeding tube coiling in the upper esophageal pouch, which reaches as low as the fourth thoracic vertebra."
+  },
+  {
+    "id": "sample_078",
+    "image": "sample_078.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the head MRI?\n<image>",
+    "gpt_answer": "The main finding in the head MRI is the aggravation of hydrocephalus and contrast enhancement of areas including the ventricular wall of the left hypothalamus and cerebellar fissure. Hydrocephalus refers to the buildup of fluid in the brain, which can cause increased pressure and potentially damage brain tissue."
+  },
+  {
+    "id": "sample_023",
+    "image": "sample_023.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of tumors are shown in the image?\n<image>",
+    "gpt_answer": "The image shows bilateral subependymal giant cell astrocytomas, which are a type of brain tumor."
+  },
+  {
+    "id": "sample_043",
+    "image": "sample_043.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the purpose of this CT scan?",
+    "gpt_answer": "The purpose of this CT scan is to evaluate the liver after a surgical resection. It helps to assess the healing process, monitor for any complications, and check for any signs of recurrence or new abnormalities in the liver or surrounding tissues."
+  },
+  {
+    "id": "sample_025",
+    "image": "sample_025.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat organ is being targeted in this image?",
+    "gpt_answer": "The organ being targeted in this image is the head of the pancreas."
+  },
+  {
+    "id": "sample_066",
+    "image": "sample_066.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What organ is shown in the image?\n<image>",
+    "gpt_answer": "The image shows a section of a bat kidney."
+  },
+  {
+    "id": "sample_046",
+    "image": "sample_046.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the image?",
+    "gpt_answer": "The main finding in the chest X-ray is the presence of a left hemothorax."
+  },
+  {
+    "id": "sample_002",
+    "image": "sample_002.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of staining was used in the image?",
+    "gpt_answer": "The staining used in the image is periodic acid Schiff (PAS) staining."
+  },
+  {
+    "id": "sample_011",
+    "image": "sample_011.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the CT scan?\n<image>",
+    "gpt_answer": "The main finding in the CT scan is the migration of a spacer into the abdominal cavity."
+  },
+  {
+    "id": "sample_022",
+    "image": "sample_022.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of stain is used in the image?",
+    "gpt_answer": "The image uses a hematoxylin and eosin (H&E) stain, which is a common staining technique in histopathology."
+  },
+  {
+    "id": "sample_042",
+    "image": "sample_042.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the patient's condition?\n<image>",
+    "gpt_answer": "The patient has experienced acute lung injury due to smoke inhalation. This can lead to respiratory distress and difficulty breathing, which is why the patient has been intubated to assist with their breathing."
+  },
+  {
+    "id": "sample_014",
+    "image": "sample_014.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the MRI scan?",
+    "gpt_answer": "The main finding in the MRI scan is the presence of a hematoma in the left temporo-parietal region of the brain. Additionally, there are two enhancing nodular lesions in the right frontal and left temporal regions."
+  },
+  {
+    "id": "sample_069",
+    "image": "sample_069.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main focus of the image?\n<image>",
+    "gpt_answer": "The main focus of the image is a lesion in the liver, specifically in segment 5 (S5). The image compares the diagnostic capabilities of computed tomography (CT) and magnetic resonance imaging (MRI) in identifying hepatocellular carcinoma (HCC), a type of liver cancer."
+  },
+  {
+    "id": "sample_099",
+    "image": "sample_099.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of imaging is shown?",
+    "gpt_answer": "The image is a chest X-ray."
+  },
+  {
+    "id": "sample_087",
+    "image": "sample_087.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the CT scan?",
+    "gpt_answer": "The main finding in the CT scan is the presence of colonic wall thickening in the proximal sigmoid colon, along with diverticula and pericolic fat stranding."
+  },
+  {
+    "id": "sample_028",
+    "image": "sample_028.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main focus of the histological observation?",
+    "gpt_answer": "The main focus of the histological observation is the intermediate zone of the articular disk and the corresponding condylar cartilage in the rat temporomandibular joint (TMJ)."
+  },
+  {
+    "id": "sample_072",
+    "image": "sample_072.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the chest X-ray?\n<image>",
+    "gpt_answer": "The main finding in the chest X-ray is the presence of bilateral infiltrates, which have worsened in the lower lung fields."
+  },
+  {
+    "id": "sample_093",
+    "image": "sample_093.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat does the chest x-ray show?",
+    "gpt_answer": "The chest x-ray shows an enlarged heart, which is referred to as cardiomegaly."
+  },
+  {
+    "id": "sample_017",
+    "image": "sample_017.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat does the chest X-ray show?",
+    "gpt_answer": "The chest X-ray shows multiple bilateral nodules with well-defined, regular borders."
+  },
+  {
+    "id": "sample_081",
+    "image": "sample_081.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of imaging is shown in the figure?",
+    "gpt_answer": "The figure shows a plain computed tomography (CT) image."
+  },
+  {
+    "id": "sample_039",
+    "image": "sample_039.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat was the condition before the follow-up MRI scan?",
+    "gpt_answer": "Before the follow-up MRI scan, the patient had septic arthritis in the facet joint."
+  },
+  {
+    "id": "sample_031",
+    "image": "sample_031.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of tissue is shown in the image?",
+    "gpt_answer": "The image shows a histopathological section of lung tissue."
+  },
+  {
+    "id": "sample_068",
+    "image": "sample_068.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What organ is shown in the image?\n<image>",
+    "gpt_answer": "The image shows a glomerulus, which is a part of the kidney. Glomeruli are small, capillary tufts that play a crucial role in the filtration of blood to form urine."
+  },
+  {
+    "id": "sample_015",
+    "image": "sample_015.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the difference between the Id1-transfected and empty vector-transfected animals?",
+    "gpt_answer": "The difference between the Id1-transfected and empty vector-transfected animals is that the Id1-transfected animals show an increase in the proliferation of middle ear epithelial cells and mucous cells compared to the empty vector-transfected controls. This is evident by the thickening of the middle ear epithelium in the Id1-transfected animals, as seen in the image."
+  },
+  {
+    "id": "sample_030",
+    "image": "sample_030.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the organ in the image?",
+    "gpt_answer": "The organ in the image is the jejunum, which is a part of the small intestine."
+  },
+  {
+    "id": "sample_027",
+    "image": "sample_027.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of scan is shown in the image?\n<image>",
+    "gpt_answer": "The image is a pre-operative computed tomography (CT) scan."
+  },
+  {
+    "id": "sample_007",
+    "image": "sample_007.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": true
+    },
+    "text": "What is the size of the lesion?\n<image>",
+    "gpt_answer": "The lesion appears to be approximately 11 mm in size."
+  },
+  {
+    "id": "sample_100",
+    "image": "sample_100.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the chest X-ray?",
+    "gpt_answer": "The main finding in the chest X-ray is the presence of pneumomediastinum, which is air in the mediastinum."
+  },
+  {
+    "id": "sample_073",
+    "image": "sample_073.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat do the black arrows indicate?",
+    "gpt_answer": "The black arrows in the portable chest X-ray image are pointing to areas of bilateral patchy lower lobe predominant airspace opacification. This means that there are areas of increased density or cloudiness in the lower lobes of both lungs, which could be due to various reasons such as infection, inflammation, or other lung conditions."
+  },
+  {
+    "id": "sample_020",
+    "image": "sample_020.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat does the chest X-ray show?",
+    "gpt_answer": "The chest X-ray shows an enlarged heart, which is referred to as cardiomegaly, and signs of pulmonary congestion."
+  },
+  {
+    "id": "sample_048",
+    "image": "sample_048.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat part of the body is shown in the image?",
+    "gpt_answer": "The image shows a noncontrast head computed tomography (CT) scan, which focuses on the brain and its surrounding structures."
+  },
+  {
+    "id": "sample_016",
+    "image": "sample_016.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of cells were injected into the spleen?",
+    "gpt_answer": "Gastric cancer cells were injected into the spleen in this xenograft model."
+  },
+  {
+    "id": "sample_034",
+    "image": "sample_034.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": true
+    },
+    "text": "<image>\nWhat is the size of the mass?",
+    "gpt_answer": "The cardiac mass in the image measures approximately 5.5 × 4.0 × 3.5 cm."
+  },
+  {
+    "id": "sample_086",
+    "image": "sample_086.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat organ is shown in the photomicrographs?",
+    "gpt_answer": "The photomicrographs show colon specimens, which are part of the large intestine in the digestive system."
+  },
+  {
+    "id": "sample_075",
+    "image": "sample_075.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What do the blank arrows indicate?\n<image>",
+    "gpt_answer": "The blank arrows in the chest X-ray image are pointing to areas of diffuse pulmonary edema. Pulmonary edema is a condition where there is an abnormal accumulation of fluid in the lungs, which can make it difficult for the person to breathe."
+  },
+  {
+    "id": "sample_009",
+    "image": "sample_009.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of cells are shown in the image?",
+    "gpt_answer": "The image shows neoplastic cells, which are mainly spindle-shaped or partly epithelioid."
+  },
+  {
+    "id": "sample_037",
+    "image": "sample_037.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What type of stain is used in the image?\n<image>",
+    "gpt_answer": "The image uses hematoxylin and eosin (H&E) stain, which is a common staining technique in histopathology."
+  },
+  {
+    "id": "sample_049",
+    "image": "sample_049.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What are the three major masses found in the image?\n<image>",
+    "gpt_answer": "The image shows three major masses located in the gallbladder, right adrenal gland, and a celiac lymph node."
+  },
+  {
+    "id": "sample_088",
+    "image": "sample_088.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of tumor is shown in the image?\n<image>",
+    "gpt_answer": "The image shows a meningioma, which is a type of tumor that arises from the meninges, the protective layers surrounding the brain and spinal cord."
+  },
+  {
+    "id": "sample_095",
+    "image": "sample_095.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat does the chest x-ray show?",
+    "gpt_answer": "The chest x-ray shows multifocal airspace opacifications in both lungs, with a more prominent appearance in the right lower zone."
+  },
+  {
+    "id": "sample_074",
+    "image": "sample_074.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat do the patchy shadows in the image indicate?",
+    "gpt_answer": "The patchy shadows in the chest X-ray image may indicate areas of increased density in the lung tissue, which could be caused by various factors such as inflammation, infection, or other lung abnormalities. These patchy shadows can be associated with conditions like pneumonia, bronchitis, or other respiratory issues."
+  },
+  {
+    "id": "sample_001",
+    "image": "sample_001.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the location of the tumor?\n<image>",
+    "gpt_answer": "The tumor is located in the retrosternal region, which means it is situated behind the sternum (breastbone)."
+  },
+  {
+    "id": "sample_018",
+    "image": "sample_018.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What can you tell me about the chest X-ray?\n<image>",
+    "gpt_answer": "The chest X-ray was taken six hours after a surgical procedure. It is likely that the image was obtained to assess the patient's postoperative condition, including the position of any medical devices, such as tubes or drains, and to check for any complications, such as pneumothorax, atelectasis, or fluid accumulation. The X-ray can also provide information about the patient's lung fields, heart size, and the bony structures of the chest."
+  },
+  {
+    "id": "sample_032",
+    "image": "sample_032.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main focus of the image?",
+    "gpt_answer": "The main focus of the image is the lung histopathology after graphene oxide exposure, specifically highlighting the presence of graphene oxide-loaded alveolar macrophages."
+  },
+  {
+    "id": "sample_097",
+    "image": "sample_097.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the cardiothoracic ratio?",
+    "gpt_answer": "The cardiothoracic ratio (CTR) is a measurement used to assess the size of the heart in relation to the size of the chest cavity. It is calculated by dividing the width of the heart by the width of the chest cavity, as seen on a chest X-ray. The CTR is expressed as a percentage, and a higher percentage may indicate an enlarged heart or other cardiac abnormalities."
+  },
+  {
+    "id": "sample_089",
+    "image": "sample_089.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat do the asterisks indicate?",
+    "gpt_answer": "The asterisks in the image are marking the locations of rib fractures."
+  },
+  {
+    "id": "sample_085",
+    "image": "sample_085.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main organ shown in the image?\n<image>",
+    "gpt_answer": "The main organ shown in the image is the stomach."
+  },
+  {
+    "id": "sample_094",
+    "image": "sample_094.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of neuroimaging is shown in the images?\n<image>",
+    "gpt_answer": "The images are from various MRI sequences, including fluid-attenuated inversion recovery (FLAIR), axial T2-weighted, coronal T2-weighted, and diffusion-weighted imaging (DWI). These MRI sequences are used to visualize different aspects of the brain and detect abnormalities in patients with limbic encephalitis."
+  },
+  {
+    "id": "sample_004",
+    "image": "sample_004.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the ground glass opacity?\n<image>",
+    "gpt_answer": "Ground glass opacity is a term used to describe a specific appearance on CT scans of the lungs. It refers to an area of increased lung density that is hazy and less defined than normal lung tissue, resembling the appearance of ground glass. Ground glass opacities can be caused by various lung conditions, such as infections, inflammation, or interstitial lung diseases."
+  },
+  {
+    "id": "sample_070",
+    "image": "sample_070.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What does the chest X-ray show?\n<image>",
+    "gpt_answer": "The chest X-ray shows bilateral pneumonia, which means that there is an infection or inflammation in both lungs."
+  },
+  {
+    "id": "sample_090",
+    "image": "sample_090.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": true
+    },
+    "text": "What is the size of the tumor?\n<image>",
+    "gpt_answer": "The tumor appears to be approximately 2 cm in diameter."
+  },
+  {
+    "id": "sample_084",
+    "image": "sample_084.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat are the red and yellow arrows pointing to?",
+    "gpt_answer": "The red arrow in the MRI image is pointing to an area of avid lesional enhancement, which indicates a region with increased contrast uptake. This can be a sign of an abnormality or lesion in the tissue. The yellow arrow is pointing to a vascular flow void at the posterolateral aspect of the lesion. Flow voids are areas in the MRI image where blood flow is not detected, appearing as dark regions. This can be due to the rapid movement of blood within the vessels, which causes the signal to be lost."
+  },
+  {
+    "id": "sample_036",
+    "image": "sample_036.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of cells are infiltrating the lung tissue?",
+    "gpt_answer": "The lung tissue in the image shows numerous lymphocyte infiltration. Lymphocytes are a type of white blood cell that plays a crucial role in the immune system."
+  },
+  {
+    "id": "sample_045",
+    "image": "sample_045.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the size of the mediastinal mass?",
+    "gpt_answer": "The mediastinal mass appears to be quite large, with dimensions that can be estimated from the image. However, it's important to remember that the actual size of the mass may vary depending on the angle and technique used to obtain the X-ray image."
+  },
+  {
+    "id": "sample_033",
+    "image": "sample_033.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the CT scan?\n<image>",
+    "gpt_answer": "The main finding in the CT scan is the presence of abscesses within or adjacent to the bilateral corpus cavernosa. The largest abscess is located in the left corpus cavernosum."
+  },
+  {
+    "id": "sample_061",
+    "image": "sample_061.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat organ is shown in the image?",
+    "gpt_answer": "The organ shown in the image is the bladder."
+  },
+  {
+    "id": "sample_019",
+    "image": "sample_019.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of tumor is shown in the image?\n<image>",
+    "gpt_answer": "The image shows a pituitary tumor, which is a growth that occurs in the pituitary gland. The pituitary gland is a small, pea-sized gland located at the base of the brain, and it is responsible for producing and regulating various hormones in the body."
+  },
+  {
+    "id": "sample_029",
+    "image": "sample_029.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What does the chest x-ray show?\n<image>",
+    "gpt_answer": "The chest x-ray shows a large opacity in the right upper pulmonary lobe. Opacity in this context refers to an area on the x-ray that appears denser or less transparent than the surrounding lung tissue, which could be due to various reasons such as fluid accumulation, infection, or a mass."
+  },
+  {
+    "id": "sample_021",
+    "image": "sample_021.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main structure shown in the image?",
+    "gpt_answer": "The main structure shown in the image is the adult human hypothalamus, which is a region of the brain that plays a crucial role in many important functions, such as regulating body temperature, thirst, hunger, and sleep, as well as controlling the release of hormones from the pituitary gland."
+  },
+  {
+    "id": "sample_098",
+    "image": "sample_098.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What does the arrow point to?\n<image>",
+    "gpt_answer": "The arrow in the lateral chest X-ray is pointing to an area of opacity in the lower lobes of the lungs, specifically in the posterior region."
+  },
+  {
+    "id": "sample_054",
+    "image": "sample_054.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the image?\n<image>",
+    "gpt_answer": "The main finding in the chest X-ray is a large pleural effusion on the right side."
+  },
+  {
+    "id": "sample_051",
+    "image": "sample_051.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What type of tissues are being compared in the image?\n<image>",
+    "gpt_answer": "The image compares primary cancerous tissues and histopathologically unchanged tissues from patients with CRC (colorectal cancer)."
+  },
+  {
+    "id": "sample_047",
+    "image": "sample_047.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What type of cells are shown in the image?\n<image>",
+    "gpt_answer": "The image shows neoplastic spindle cells, which are a type of abnormal cell that can be found in certain tumors."
+  },
+  {
+    "id": "sample_024",
+    "image": "sample_024.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the image?",
+    "gpt_answer": "The main finding in the computed tomography (CT) image is an osteolytic lesion with soft tissue density in the body of the mandible."
+  },
+  {
+    "id": "sample_059",
+    "image": "sample_059.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat organ is shown in the image?",
+    "gpt_answer": "The image shows the prostate gland, which is a part of the male reproductive system."
+  },
+  {
+    "id": "sample_010",
+    "image": "sample_010.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of cells are shown in the image?",
+    "gpt_answer": "The image shows lymphocytes with plasmacytoid features. These cells are uniform, small, and abundant in the sample."
+  },
+  {
+    "id": "sample_082",
+    "image": "sample_082.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat can you see in the chest X-ray?",
+    "gpt_answer": "The chest X-ray shows bilateral infiltrates, which are abnormal opacities or areas of increased density in both lungs. These infiltrates can be caused by various conditions, such as infections, inflammation, or other lung diseases."
+  },
+  {
+    "id": "sample_006",
+    "image": "sample_006.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the orientation of the chest X-ray?\n<image>",
+    "gpt_answer": "The orientation of the chest X-ray is a posteroanterior (PA) view. This means that the X-ray beam passes from the back (posterior) of the patient to the front (anterior), with the image receptor placed in front of the patient. The PA view is a common orientation for chest X-rays, as it provides a clear view of the lungs, heart, and other structures within the thoracic cavity."
+  },
+  {
+    "id": "sample_041",
+    "image": "sample_041.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of cells are shown in the image?",
+    "gpt_answer": "The image shows dysplastic small cells with polymorphic nuclei and an increased nuclear to cytoplasmic ratio."
+  },
+  {
+    "id": "sample_005",
+    "image": "sample_005.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat side of the lung has a pleural effusion?",
+    "gpt_answer": "The right side of the lung has a pleural effusion."
+  },
+  {
+    "id": "sample_035",
+    "image": "sample_035.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the main finding in the right hemithorax?\n<image>",
+    "gpt_answer": "The main finding in the right hemithorax is opacification, which means that the area appears more opaque or dense on the chest X-ray."
+  },
+  {
+    "id": "sample_013",
+    "image": "sample_013.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What organ is shown in the image?\n<image>",
+    "gpt_answer": "The image shows the spleen, which is an organ in the human body."
+  },
+  {
+    "id": "sample_071",
+    "image": "sample_071.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What type of images are shown in part E?\n<image>",
+    "gpt_answer": "In part E of the figure, there are images of heart tissue sections stained with hematoxylin and eosin (H&E) and Masson's trichrome staining. These staining techniques are commonly used to visualize the cellular structure and composition of tissues under a microscope. H&E staining highlights the nuclei and cytoplasm of cells, while Masson's trichrome staining is used to differentiate between collagen fibers and muscle fibers in the tissue. The images were taken using a microscope and camera setup at a specific magnification."
+  },
+  {
+    "id": "sample_055",
+    "image": "sample_055.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What type of imaging technique is used in this image?\n<image>",
+    "gpt_answer": "The image is a coronal computed tomography (CT) scan of the brain."
+  },
+  {
+    "id": "sample_040",
+    "image": "sample_040.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": true
+    },
+    "text": "What is the main structure in the image?\n<image>",
+    "gpt_answer": "The main structure in the image is a gross specimen of the terminal ileum, which is the final section of the small intestine. The image also shows a collapsed cyst within the lumen of the terminal ileum."
+  },
+  {
+    "id": "sample_056",
+    "image": "sample_056.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the abnormality in the chest X-ray?",
+    "gpt_answer": "The chest X-ray shows an area of consolidation in the left lower lung field. Consolidation refers to a region of the lung where the air spaces (alveoli) are filled with fluid, pus, or other material, making the lung tissue appear denser or more solid on the X-ray."
+  },
+  {
+    "id": "sample_096",
+    "image": "sample_096.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the difference between T2 weighted MRI and DW-MRI?",
+    "gpt_answer": "T2-weighted MRI (T2W MRI) and diffusion-weighted MRI (DW-MRI) are two different types of magnetic resonance imaging techniques that provide different types of information about the tissues being imaged.\n\nT2-weighted MRI highlights differences in the relaxation times of tissues, which can help visualize various structures and abnormalities within the body. T2W MRI images typically show fluids as bright (high signal intensity) and fat as dark (low signal intensity). This type of MRI is often used to visualize edema, inflammation, and tumors.\n\nDiffusion-weighted MRI (DW-MRI), on the other hand, measures the random motion of water molecules within tissues. This technique is sensitive to the microscopic movement of water molecules and can provide information about the cellular environment. DW-MRI is particularly useful for detecting acute ischemic stroke, as well as for characterizing tumors and differentiating between benign and malignant lesions.\n\nIn the context of the figure, it appears that the T2-weighted MRI image provides a more distinguishable classification of the structures in the patient's body compared to the DW-MRI image."
+  },
+  {
+    "id": "sample_079",
+    "image": "sample_079.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": true,
+      "gross": false
+    },
+    "text": "What type of tissue is shown in the image?\n<image>",
+    "gpt_answer": "The image shows histological tissue from a patient with Crohn's disease, which is a type of inflammatory bowel disease that affects the gastrointestinal tract."
+  },
+  {
+    "id": "sample_064",
+    "image": "sample_064.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the black arrow pointing to?",
+    "gpt_answer": "The black arrow in the image is pointing to a bulky, inhomogeneously enhancing mass in the head of the pancreas."
+  },
+  {
+    "id": "sample_091",
+    "image": "sample_091.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of imaging technique is used in this figure?",
+    "gpt_answer": "The figure shows a bone scintigraphy, which is a nuclear imaging technique that helps visualize bone metabolism and detect any abnormalities. Additionally, the figure mentions the use of a Short Tau Inversion Recovery (STIR) image and a spin echo T1-weighted sequence in magnetic resonance imaging (MRI) for further evaluation and guidance during a biopsy."
+  },
+  {
+    "id": "sample_080",
+    "image": "sample_080.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of scan is shown in the image?",
+    "gpt_answer": "The image is a CT (computed tomography) scan of the patient's chest."
+  },
+  {
+    "id": "sample_083",
+    "image": "sample_083.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the age of the patient?\n<image>",
+    "gpt_answer": "The patient is a 73-year-old male."
+  },
+  {
+    "id": "sample_060",
+    "image": "sample_060.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What is the white arrow pointing to?\n<image>",
+    "gpt_answer": "The white arrow in the MRI scan is pointing to a pseudoaneurysm."
+  },
+  {
+    "id": "sample_067",
+    "image": "sample_067.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": true
+    },
+    "text": "What is the main focus of the image?\n<image>",
+    "gpt_answer": "The main focus of the image is the gross appearance of the abdomen, which is the external view of the abdominal region."
+  },
+  {
+    "id": "sample_092",
+    "image": "sample_092.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the CT scan?",
+    "gpt_answer": "The main finding in the CT scan is a retroperitoneal abscess that appears to be tracking through an intramuscular opening onto the skin in the right paraspinal region."
+  },
+  {
+    "id": "sample_062",
+    "image": "sample_062.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of lesion is shown in the image?",
+    "gpt_answer": "The image shows a large round pulmonary lesion, which is an Echinococcus cyst."
+  },
+  {
+    "id": "sample_003",
+    "image": "sample_003.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": true,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main feature of the image?",
+    "gpt_answer": "The main feature of the image is the osteoid osteoma, which is a benign bone tumor, located in the femur. The image shows a radiolucent nidus and surrounding bony sclerosis and cortical thickening."
+  },
+  {
+    "id": "sample_058",
+    "image": "sample_058.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": true,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat type of MRI image is shown?",
+    "gpt_answer": "The image is a T1-weighted brain MRI."
+  },
+  {
+    "id": "sample_008",
+    "image": "sample_008.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat does the image show?",
+    "gpt_answer": "The image is a chest X-ray that shows a widened superior mediastinum. The mediastinum is the central compartment of the thoracic cavity, which contains various organs and structures, such as the heart, esophagus, trachea, and major blood vessels. The superior mediastinum is the upper part of the mediastinum, located above the heart."
+  },
+  {
+    "id": "sample_050",
+    "image": "sample_050.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "<image>\nWhat is the main finding in the chest X-ray?",
+    "gpt_answer": "The main finding in the chest X-ray is the presence of cardiomegaly, which is an enlargement of the heart. Additionally, there is pleural effusion and a nodular shadow in the right lower lung field."
+  },
+  {
+    "id": "sample_057",
+    "image": "sample_057.jpg",
+    "domain": {
+      "chest_xray": true,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": false
+    },
+    "text": "What does the chest X-ray show about the cardiac area?\n<image>",
+    "gpt_answer": "The chest X-ray shows a normal cardiac area with a prominent ventricular arch."
+  },
+  {
+    "id": "sample_065",
+    "image": "sample_065.jpg",
+    "domain": {
+      "chest_xray": false,
+      "mri": false,
+      "ct_scan": false,
+      "histology": false,
+      "gross": true
+    },
+    "text": "What is the texture of the tumor?\n<image>",
+    "gpt_answer": "The texture of the tumor appears to be firm and fibrous."
+  }
+]

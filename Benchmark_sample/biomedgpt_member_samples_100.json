@@ -1,0 +1,702 @@
+[
+  {
+    "id": "sample_097",
+    "image": "sample_097.jpg",
+    "membership": "member",
+    "text": "Does an infarct in the brain show dissolution of the tissue?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_024",
+    "image": "sample_024.jpg",
+    "membership": "member",
+    "text": "Is reversible injury thicker than 2 cm normal,  1-1.5 cm in the example of myocardial hypertrophy lower left?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_025",
+    "image": "sample_025.jpg",
+    "membership": "member",
+    "text": "Does reversibly injured myocardium show functional effects without any gross or light microscopic changes,  or reversible changes such as cellular swelling and fatty change?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_026",
+    "image": "sample_026.jpg",
+    "membership": "member",
+    "text": "What does the transmural light area in the posterolateral left ventricle represent in the specimen showing necrosis?",
+    "answer": "1|!+acute myocardial infarction"
+  },
+  {
+    "id": "sample_027",
+    "image": "sample_027.jpg",
+    "membership": "member",
+    "text": "Does reversible injury represent an acute myocardial infarction in the specimen showing necrosis?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_010",
+    "image": "sample_010.jpg",
+    "membership": "member",
+    "text": "Is reversible injury caused by aging and reduced blood supply?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_011",
+    "image": "sample_011.jpg",
+    "membership": "member",
+    "text": "What have the meninges been stripped from?",
+    "answer": "1|!+the bottom half of each specimen"
+  },
+  {
+    "id": "sample_028",
+    "image": "sample_028.jpg",
+    "membership": "member",
+    "text": "How does low-power view of a cross section of a skin blister show the epidermis separated from the dermis?",
+    "answer": "1|!+by a focal collection serous effusion"
+  },
+  {
+    "id": "sample_069",
+    "image": "sample_069.jpg",
+    "membership": "member",
+    "text": "What is the major initiator of coagulation?",
+    "answer": "1|!+tissue factor"
+  },
+  {
+    "id": "sample_070",
+    "image": "sample_070.jpg",
+    "membership": "member",
+    "text": "What is tissue factor, in vivo?",
+    "answer": "1|!+the major initiator of coagulation"
+  },
+  {
+    "id": "sample_071",
+    "image": "sample_071.jpg",
+    "membership": "member",
+    "text": "What correspond to cofactors?",
+    "answer": "1|!+the light green polypeptides"
+  },
+  {
+    "id": "sample_075",
+    "image": "sample_075.jpg",
+    "membership": "member",
+    "text": "What does the initial reaction complex consist of?",
+    "answer": "1|!+a protease (factor viia)"
+  },
+  {
+    "id": "sample_076",
+    "image": "sample_076.jpg",
+    "membership": "member",
+    "text": "Does the initial reaction complex consist of a protease, a substrate, and a reaction accelerator assembled on a platelet phospholipid surface?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_058",
+    "image": "sample_058.jpg",
+    "membership": "member",
+    "text": "What is lodged in a pulmonary artery branch?",
+    "answer": "1|!+embolus"
+  },
+  {
+    "id": "sample_080",
+    "image": "sample_080.jpg",
+    "membership": "member",
+    "text": "What is the remote kidney infarct replaced by?",
+    "answer": "1|!+a large fibrotic scar"
+  },
+  {
+    "id": "sample_081",
+    "image": "sample_081.jpg",
+    "membership": "member",
+    "text": "How is the remote kidney infarct replaced?",
+    "answer": "1|!+by a large fibrotic scar"
+  },
+  {
+    "id": "sample_059",
+    "image": "sample_059.jpg",
+    "membership": "member",
+    "text": "Is failure to stain seen with antibodies against various nuclear antigens,  including Sm and RNPs?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_030",
+    "image": "sample_030.jpg",
+    "membership": "member",
+    "text": "Do thrombus in the left and right ventricular apices correspond to wire loops seen by light microscopy?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_051",
+    "image": "sample_051.jpg",
+    "membership": "member",
+    "text": "Does the remote kidney infarct show liquefactive degeneration of the basal layer of the epidermis and edema at the dermoepidermal junction?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_067",
+    "image": "sample_067.jpg",
+    "membership": "member",
+    "text": "Does the extensive subcutaneous fibrosis show inflammatory cells within the capillary loops glomerulitis,  accumulation of mesangial matrix,  and duplication of the capillary basement membrane?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_062",
+    "image": "sample_062.jpg",
+    "membership": "member",
+    "text": "What shows fibrosis in this trichrome stain?",
+    "answer": "1|!+the blue area"
+  },
+  {
+    "id": "sample_063",
+    "image": "sample_063.jpg",
+    "membership": "member",
+    "text": "Does the tissue factor show fibrosis,  contrasted with the normal kidney right in this trichrome stain?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_065",
+    "image": "sample_065.jpg",
+    "membership": "member",
+    "text": "What is orderly differentiation of squamous cells?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_066",
+    "image": "sample_066.jpg",
+    "membership": "member",
+    "text": "Is the basement membrane intact?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_044",
+    "image": "sample_044.jpg",
+    "membership": "member",
+    "text": "Are large,  flat cells with small nuclei typical?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_045",
+    "image": "sample_045.jpg",
+    "membership": "member",
+    "text": "Is atrophy of the brain evident?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_046",
+    "image": "sample_046.jpg",
+    "membership": "member",
+    "text": "What is genetic analysis of cancers being utilized to do?",
+    "answer": "1|!+to identify mutations that can be targeted by drugs"
+  },
+  {
+    "id": "sample_047",
+    "image": "sample_047.jpg",
+    "membership": "member",
+    "text": "Are the necrotic cells being utilized to identify mutations that can be targeted by drugs?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_054",
+    "image": "sample_054.jpg",
+    "membership": "member",
+    "text": "Are low-power view of a thrombosed artery apparent?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_055",
+    "image": "sample_055.jpg",
+    "membership": "member",
+    "text": "What is consolidated by a combination of both secretions and pneumonia?",
+    "answer": "1|!+the pulmonary parenchyma"
+  },
+  {
+    "id": "sample_050",
+    "image": "sample_050.jpg",
+    "membership": "member",
+    "text": "Does a large neuron have obvious lipid vacuolation under the light microscope?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_012",
+    "image": "sample_012.jpg",
+    "membership": "member",
+    "text": "Are the midface structures fused or ill-formed?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_022",
+    "image": "sample_022.jpg",
+    "membership": "member",
+    "text": "Is this Hyaline membrane disease?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_021",
+    "image": "sample_021.jpg",
+    "membership": "member",
+    "text": "Are numerous islands of extramedullary hematopoiesis scattered among mature hepatocytes in this histologic preparation from an infant with nonimmune hydrops fetalis?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_029",
+    "image": "sample_029.jpg",
+    "membership": "member",
+    "text": "Is the blood-brain barrier less developed in the neonatal period than it is in adulthood?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_015",
+    "image": "sample_015.jpg",
+    "membership": "member",
+    "text": "Had the congenital capillary hemangioma at 2 years of age after the lesion undergone spontaneous regression?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_006",
+    "image": "sample_006.jpg",
+    "membership": "member",
+    "text": "Is this tumor composed of small cells embedded in a finely fibrillar matrix?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_096",
+    "image": "sample_096.jpg",
+    "membership": "member",
+    "text": "Are bile duct cells and canals of hering produced by radiation therapy of the neck region?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_093",
+    "image": "sample_093.jpg",
+    "membership": "member",
+    "text": "Is vascular changes and fibrosis of salivary glands produced by radiation therapy of the neck region?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_095",
+    "image": "sample_095.jpg",
+    "membership": "member",
+    "text": "How is vascular changes and fibrosis of salivary glands produced?",
+    "answer": "1|!+by radiation therapy of the neck region"
+  },
+  {
+    "id": "sample_020",
+    "image": "sample_020.jpg",
+    "membership": "member",
+    "text": "How did note bowing of legs as a consequence of the formation of poorly mineralize bone in a child?",
+    "answer": "1|!+with rickets"
+  },
+  {
+    "id": "sample_014",
+    "image": "sample_014.jpg",
+    "membership": "member",
+    "text": "What do infected cells show?",
+    "answer": "1|!+distinct nuclear and ill-defined cytoplasmic"
+  },
+  {
+    "id": "sample_007",
+    "image": "sample_007.jpg",
+    "membership": "member",
+    "text": "What show diffuse granular cyto-plasm,  reflecting accumulated hepatitis B surface antigen HBsAg in chronic infections?",
+    "answer": "1|!+infected hepatocytes"
+  },
+  {
+    "id": "sample_008",
+    "image": "sample_008.jpg",
+    "membership": "member",
+    "text": "Do those with tumors that had mycn amplification show diffuse granular cyto-plasm,  reflecting accumulated hepatitis B surface antigen HBsAg in chronic infections?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_023",
+    "image": "sample_023.jpg",
+    "membership": "member",
+    "text": "Is the lumen markedly narrowed?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_094",
+    "image": "sample_094.jpg",
+    "membership": "member",
+    "text": "Does the fatty streak in an experimental hypercholesterolemic rabbit demonstrate intimal,  macrophage-derived foam cells ?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_098",
+    "image": "sample_098.jpg",
+    "membership": "member",
+    "text": "What shows the regular layered pattern of elastic tissue?",
+    "answer": "1|!+normal media for comparison"
+  },
+  {
+    "id": "sample_017",
+    "image": "sample_017.jpg",
+    "membership": "member",
+    "text": "What does modified silver stain demonstrate?",
+    "answer": "1|!+clusters of tangled bacilli"
+  },
+  {
+    "id": "sample_016",
+    "image": "sample_016.jpg",
+    "membership": "member",
+    "text": "What shows a thickened neointima overlying the stent wires black diamond encroaches on the lumen asterisk?",
+    "answer": "1|!+histologic view"
+  },
+  {
+    "id": "sample_048",
+    "image": "sample_048.jpg",
+    "membership": "member",
+    "text": "Where is the posterior wall?",
+    "answer": "1|!+at the top"
+  },
+  {
+    "id": "sample_039",
+    "image": "sample_039.jpg",
+    "membership": "member",
+    "text": "Has acute viral hepatitis been distorted by the enlarged right ventricle?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_079",
+    "image": "sample_079.jpg",
+    "membership": "member",
+    "text": "One cusp has a partial fusion at whose center ?",
+    "answer": "1|!+its"
+  },
+  {
+    "id": "sample_072",
+    "image": "sample_072.jpg",
+    "membership": "member",
+    "text": "Is Margin P blue in this Masson trichrome-stained preparation?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_053",
+    "image": "sample_053.jpg",
+    "membership": "member",
+    "text": "Are bite cells similar to the one in this smear produced?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_052",
+    "image": "sample_052.jpg",
+    "membership": "member",
+    "text": "What results for the ALL are shown in the figure?",
+    "answer": "1|!+flow cytometry"
+  },
+  {
+    "id": "sample_037",
+    "image": "sample_037.jpg",
+    "membership": "member",
+    "text": "Does the low-power view show diffuse effacement of nodal architecture?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_038",
+    "image": "sample_038.jpg",
+    "membership": "member",
+    "text": "Is sci transl present in this field?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_074",
+    "image": "sample_074.jpg",
+    "membership": "member",
+    "text": "Are normal macrophages better appreciated at a lower magnification?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_032",
+    "image": "sample_032.jpg",
+    "membership": "member",
+    "text": "What include a cell in the center of the field with multiple needlelike Auer rods?",
+    "answer": "1|!+other characteristic findings "
+  },
+  {
+    "id": "sample_033",
+    "image": "sample_033.jpg",
+    "membership": "member",
+    "text": "What do other characteristic findings include?",
+    "answer": "1|!+a cell in the center of the field with multiple needlelike auer rods"
+  },
+  {
+    "id": "sample_077",
+    "image": "sample_077.jpg",
+    "membership": "member",
+    "text": "Do the release of macrophage-derived fibrogenic cytokines such as transforming growth factor-beta stimulate fibroblast growth and collagen deposition associated with the healing phase of injury?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_068",
+    "image": "sample_068.jpg",
+    "membership": "member",
+    "text": "What are distended?",
+    "answer": "1|!+other alveoli"
+  },
+  {
+    "id": "sample_034",
+    "image": "sample_034.jpg",
+    "membership": "member",
+    "text": "How is the fibrosis,  which varies in intensity?",
+    "answer": "1|!+more pronounced subpleural region"
+  },
+  {
+    "id": "sample_035",
+    "image": "sample_035.jpg",
+    "membership": "member",
+    "text": "Is high-power view of another region associated with fibrosis?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_043",
+    "image": "sample_043.jpg",
+    "membership": "member",
+    "text": "Did fatty streak in an experimental hypercholesterolemic rabbit reveal the typical beading and knobbed ends?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_057",
+    "image": "sample_057.jpg",
+    "membership": "member",
+    "text": "Are loosely formed interstitial granulomas and chronic inflammation characteristic?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_078",
+    "image": "sample_078.jpg",
+    "membership": "member",
+    "text": "Is the left ventricle uniformly consolidated?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_004",
+    "image": "sample_004.jpg",
+    "membership": "member",
+    "text": "Where are hilar lymph nodes with caseation seen?",
+    "answer": "1|!+on the left"
+  },
+  {
+    "id": "sample_092",
+    "image": "sample_092.jpg",
+    "membership": "member",
+    "text": "Are the upper parts of both lungs riddled with gray-white areas of caseation and multiple areas of softening and cavitation?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_018",
+    "image": "sample_018.jpg",
+    "membership": "member",
+    "text": "What do histoplasma capsulatum yeast forms fill?",
+    "answer": "1|!+phagocytes in the lymph node of a patient with disseminated histoplasmosis"
+  },
+  {
+    "id": "sample_089",
+    "image": "sample_089.jpg",
+    "membership": "member",
+    "text": "Are a majority of the tumor cells similar to those in frank carcinoma apart from the lack of basement membrane disruption in CIS?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_100",
+    "image": "sample_100.jpg",
+    "membership": "member",
+    "text": "Does the silver methenamine-stained glomerulus appear normal,  with a delicate basement membrane?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_019",
+    "image": "sample_019.jpg",
+    "membership": "member",
+    "text": "Is characteristic immunofluorescence deposition of IgA,  principally in mesangial regions,  evident?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_005",
+    "image": "sample_005.jpg",
+    "membership": "member",
+    "text": "Is the cortical surface studded with focal pale abscesses,  more numerous in the upper pole and middle region of the kidney?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_087",
+    "image": "sample_087.jpg",
+    "membership": "member",
+    "text": "Is centimeter rule shown for scale?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_083",
+    "image": "sample_083.jpg",
+    "membership": "member",
+    "text": "Is the cut surface striking?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_084",
+    "image": "sample_084.jpg",
+    "membership": "member",
+    "text": "Is a uncleolar pattern more commonly used to identify varices?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_088",
+    "image": "sample_088.jpg",
+    "membership": "member",
+    "text": "What are present in this postmortem specimen corresponding to the angiogram in the figure?",
+    "answer": "1|!+collapsed varices"
+  },
+  {
+    "id": "sample_003",
+    "image": "sample_003.jpg",
+    "membership": "member",
+    "text": "How is endoscopic view of typical antral ulcer associated?",
+    "answer": "1|!+with nsaid use"
+  },
+  {
+    "id": "sample_001",
+    "image": "sample_001.jpg",
+    "membership": "member",
+    "text": "What do carcinoid tumors form?",
+    "answer": "1|!+a submucosal nodule"
+  },
+  {
+    "id": "sample_002",
+    "image": "sample_002.jpg",
+    "membership": "member",
+    "text": "Do neutrophils assume a salt-and-pepper pattern?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_040",
+    "image": "sample_040.jpg",
+    "membership": "member",
+    "text": "What is at the center of a lobule, while the portal tracts are at the periphery in the lobular model?",
+    "answer": "1|!+the terminal hepatic vein"
+  },
+  {
+    "id": "sample_041",
+    "image": "sample_041.jpg",
+    "membership": "member",
+    "text": "Where is the terminal hepatic vein in the lobular model?",
+    "answer": "1|!+at the center of the lobule"
+  },
+  {
+    "id": "sample_042",
+    "image": "sample_042.jpg",
+    "membership": "member",
+    "text": "Is remote kidney infarct at the center of a lobule, while the portal tracts are at the periphery in the lobular model?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_082",
+    "image": "sample_082.jpg",
+    "membership": "member",
+    "text": "Is there very little portal mononuclear infiltration in acute hepatitis or sometimes none at all?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_031",
+    "image": "sample_031.jpg",
+    "membership": "member",
+    "text": "Does chronic viral hepatitis due to HCV show characteristic portal tract expansion by a dense lymphoid infiltrate?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_049",
+    "image": "sample_049.jpg",
+    "membership": "member",
+    "text": "Does hepatocellular iron appear blue in this Prussian blue-stained section?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_056",
+    "image": "sample_056.jpg",
+    "membership": "member",
+    "text": "Does periodic acid-Schiff stain after diastase digestion of the liver?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_064",
+    "image": "sample_064.jpg",
+    "membership": "member",
+    "text": "Is the embolus pale,  with a hemorrhagic margin?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_060",
+    "image": "sample_060.jpg",
+    "membership": "member",
+    "text": "What are visible?",
+    "answer": "1|!+major blood vessels"
+  },
+  {
+    "id": "sample_061",
+    "image": "sample_061.jpg",
+    "membership": "member",
+    "text": "What is notable for a variegated mottled red appearance,  representing congestion and hemorrhage in the centrilobular regions of the parenchyma?",
+    "answer": "1|!+the cut liver section"
+  },
+  {
+    "id": "sample_073",
+    "image": "sample_073.jpg",
+    "membership": "member",
+    "text": "Did the polypoid areas grow in distorted versions of normal architecture : large pseudoacinar spaces,  essentially malformed,  dilated bile canaliculi?",
+    "answer": "1|!+no"
+  },
+  {
+    "id": "sample_036",
+    "image": "sample_036.jpg",
+    "membership": "member",
+    "text": "Are several faceted black gallstones present in this otherwise unremarkable gallbladder from a patient with a mechanical mitral valve prosthesis,  leading to chronic intravascular hemolysis?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_099",
+    "image": "sample_099.jpg",
+    "membership": "member",
+    "text": "What do testicular teratomas contain?",
+    "answer": "1|!+mature cells from endodermal"
+  },
+  {
+    "id": "sample_009",
+    "image": "sample_009.jpg",
+    "membership": "member",
+    "text": "What is caused predominantly by stromal,  rather than glandular,  proliferation in other cases of nodular hyperplasia?",
+    "answer": "1|!+nodularity "
+  },
+  {
+    "id": "sample_013",
+    "image": "sample_013.jpg",
+    "membership": "member",
+    "text": "Does higher magnification show several small malignant glands with enlarged nuclei,  prominent nucleoli,  and dark cytoplasm,  as compared with the larger,  benign gland?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_086",
+    "image": "sample_086.jpg",
+    "membership": "member",
+    "text": "What are present in the underlying dermis?",
+    "answer": "1|!+chronic inflammatory cells"
+  },
+  {
+    "id": "sample_091",
+    "image": "sample_091.jpg",
+    "membership": "member",
+    "text": "Did ervical transformation zone show the transition from mature glycogenated squamous epithelium,  to immature metaplastic squamous cells,  to columnar endocervical glandular epithelium?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_085",
+    "image": "sample_085.jpg",
+    "membership": "member",
+    "text": "Are these cells exfoliated?",
+    "answer": "1|!+yes"
+  },
+  {
+    "id": "sample_090",
+    "image": "sample_090.jpg",
+    "membership": "member",
+    "text": "Does this observation reflect the progressive loss of cellular differentiation on the surface of the cervical lesions from which these cells are exfoliated?",
+    "answer": "1|!+yes"
+  }
+]
