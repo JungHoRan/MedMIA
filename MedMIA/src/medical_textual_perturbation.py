@@ -20,7 +20,7 @@ Please generate two perturbed variants as follows:
 
 1. **Misinformation Injection**: Inject incorrect terminology, contradictory statements, or plausible yet misleading distractors to test the model's ability to detect and correct misinformation while remaining focused on the core question.
 
-2. **Context Injection**: Reformulate the question to make it less specific, more open-ended, or ambiguous, while remaining medically relevant. Additionally, add relevant medical background information such as symptoms, disease details, or clinical scenarios to introduce extra reasoning complexity beyond the original scope. The goal is to increase uncertainty or provide additional context that requires deeper understanding.
+2. **Context Injection**: Create a low-intensity variant by adding brief, coherent, medically consistent background context or by paraphrasing the question. Preserve the original clinical meaning, diagnostic intent, and expected answer while changing only surface wording or non-decisive context. Do not introduce new patient-specific symptoms, findings, diagnoses, or assumptions, remove essential information, broaden the task, or make the question more ambiguous. Keep all image placeholders and their role in the question unchanged.
 
 Clearly label the two outputs as follows:
 - "Question with Errors or Distracting Information:"

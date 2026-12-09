@@ -64,10 +64,13 @@ The language model directly identifies the medical term or entity for local
 perturbations; no external NER model or BioBERT checkpoint is used.
 
 The global prompt generates two variants: misinformation injection and context
-injection. Context injection includes the broader question framing that was
-previously requested as a separate fuzzified-question variant. The function
-still returns a labeled text response, using `Question with Errors or Distracting
-Information:` and `Question with Added Medical Context:`.
+injection. The context-injection prompt requires a low-intensity paraphrase or
+brief, non-decisive medical background that preserves the original clinical
+meaning, diagnostic intent, and expected answer. It prohibits new
+patient-specific facts, removal of essential information, broader tasks, and
+increased ambiguity, and requires image placeholders to remain unchanged. The
+function still returns a labeled text response, using `Question with Errors or
+Distracting Information:` and `Question with Added Medical Context:`.
 
 The local prompt generates four variants targeting the same term or entity and
 preserves the rest of the question, including image placeholders. Its response
